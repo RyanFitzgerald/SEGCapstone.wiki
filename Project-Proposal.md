@@ -1,5 +1,3 @@
-# Project Proposal
-
 This page contains the proposal for project for SEG4910/11 and briefly outlines all of it's important aspects.
 
 ## Outline
