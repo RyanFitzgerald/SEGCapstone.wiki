@@ -23,3 +23,7 @@ This page explains the development environments used throughout this project and
 ### [Project Architecture](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Project-Architecture)
 
 This page explains the general architecture for the system that was developed for this project.
+
+### [User Manual](https://github.com/RyanFitzgerald/SEGCapstone/wiki/User-Manual)
+
+This page explains how the system works for the end user.
