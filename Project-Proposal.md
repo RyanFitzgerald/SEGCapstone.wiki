@@ -4,13 +4,14 @@ This page contains the proposal for project for SEG4910/11 and briefly outlines 
 
 ## Outline
 
-[1. Project Description](#anchors-in-markdown)
-2. Team Members and Roles
-3. Project Objectives
-4. Expected Architecture
-5. Anticipated Risks
-6. Legal and Social Issues
-7. Initial Plans
+
+1. [Project Description](#1-project-description)
+2. [Team Members and Roles](#2-team-members-and-roles)
+3. [Project Objectives](#3-project-objectives)
+4. [Expected Architecture](#4-expected-architecture)
+5. [Anticipated Risks](#5-anticipated-risks)
+6. [Legal and Social Issues](#6-legal-and-social-issues)
+7. [Initial Plans](#7-initial-plans)
 
 ### 1. Project Description
 
