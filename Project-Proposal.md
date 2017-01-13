@@ -4,7 +4,7 @@ This page contains the proposal for project for SEG4910/11 and briefly outlines 
 
 ## Outline
 
-1. Project Description
+[1. Project Description](#anchors-in-markdown)
 2. Team Members and Roles
 3. Project Objectives
 4. Expected Architecture
