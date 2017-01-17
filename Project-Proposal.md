@@ -13,11 +13,31 @@ This page contains the proposal for project for SEG4910/11 and briefly outlines 
 
 ### 1. Project Description
 
-[content]
+The system being built for our capstone project aims to be an all-in-one hub for renovators and contractors. After some discussion with our customer, we found that many contractors have difficult managing their projects and customers. They spend much of their time on tasks related to the project itself, so the added burden of managing all customer and project documents adds up fairly quickly.
+
+With our system, we want to provide a central hub that serves as a one stop shop for everything a contractor or any other employees would require. Instead of keeping large amounts of paper records and having to go through them, they can access the site that will provide all of that for them with a single search. There would exist a central storage for all customer and project information (on the cloud), where it can be accessed from anywhere and backed up in a safer way through an easy to use interface. Although storing the information is important and one of the main tasks, the area of focus for this project is HOW individuals will be able to access the information and in what capacity. In addition to storage, the system will also be able to automatically interact with customers, such as sending invoices, updates on projects, contracts, online surveys when the project is complete, etc.
+
+Different employees at the company will interact with the system in different capacities and therefore will have varying levels of access, for example:
+
+- Owner (client) : will be able to access every portion of the system and all associated information to easily look up any topic, customer, or project that's been stored
+- Office administrators : be able to easily look up old projects and customer information in case there is a need to contact
+- Accountants : access project information related to costs (i.e. cost of materials, how much the customer was quoted, etc)
+- Sales : be able to pull up information from past projects, such as client addresses (in case potential clients want to see the work in person), images of old projects, etc.
+- Installers : be able to add notes to each customer / project file as it progresses
 
 ### 2. Team Members and Roles
 
-[content]
+#### Ryan Fitzgerald
+
+Ryan will be taking on the role of Project Manager and Developer. He will also contribute to the design of the system's architecture as needed.
+
+#### Cody McCoshen
+
+Cody will be taking on the role of Build/QA Manager and Developer. He will also contribute to the design of the system's architecture as needed.
+
+#### David Ganim
+
+David will be taking on the role of Business Analyst and Developer. He will also contribute to the design of the system's architecture as needed.
 
 ### 3. Project Objectives
 
