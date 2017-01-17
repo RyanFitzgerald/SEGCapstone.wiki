@@ -41,11 +41,25 @@ David will be taking on the role of Business Analyst and Developer. He will also
 
 ### 3. Project Objectives
 
-[content]
+The main project objectives are to streamline the workflow for the contractor and his employees. We want to greatly reduce time spent on rudimentary administrative tasks so everyone can better spend their time elsewhere. We also want everyone to be able to access any and all information at the click of the bottom so they no longer need to go through old paperwork which is rather time consuming as well.
+
+This project will be classified as a success if we can deliver a project that the company (client) uses and ultimately can say they save time in their day-to-day work by having access to the stored information online and if that saved time is put towards other tasks.
 
 ### 4. Expected Architecture
 
-[content]
+The expected architecture for this project is as follows:
+
+#### Front-End
+
+The front-end will consist of a CSS framework such as Foundation or Bootstrap in order to ensure the website is responsive. Also, we will utilize React.js in order to help build out a single-page application (SPA). In addition, there will more than likely be multiple third-party JavaScript libraries used along the way as well in order to supplement the system and increase the user experience.
+
+#### Back-End
+
+The back-end will be written in Node.js as well as the Express.js framework in order to help with tasks such as routing.
+
+#### Server
+
+The server will be hosted on a Digital Ocean droplet or Heroku instance with the potential use of Amazon EC2 should there require larger storage needs.
 
 ### 5. Anticipated Risks
 
@@ -57,4 +71,4 @@ David will be taking on the role of Business Analyst and Developer. He will also
 
 ### 7. Initial Plans
 
-[content]
+The initial plan
