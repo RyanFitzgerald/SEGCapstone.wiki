@@ -63,11 +63,11 @@ The server will be hosted on a Digital Ocean droplet or Heroku instance with the
 
 ### 5. Anticipated Risks
 
-[content]
+Engineering challenges associated with this project will primarily be around the storage, security, and redundancy of data. Since there will be a large number of projects stored (as well as associated data such as pictures, etc), the system will most likely require a great deal of storage. With the large storage, it will still need to be responsive and be able to performance well and in an acceptable amount of time. Moreover, since there will be addresses and personal information stored, security must be a factor. Finally, since the employees will begin to rely on the system, it needs to be able to be online all the time, or at least have measures in place to plan for the rare events that it goes offline for any number of reasons.
 
 ### 6. Legal and Social Issues
 
-[content]
+There should not be any legal and social issues associated with the project, with the exception of potential legal guidelines around the storage and use of personal data (such as addresses).
 
 ### 7. Initial Plans
 
