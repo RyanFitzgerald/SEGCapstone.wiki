@@ -25,4 +25,28 @@ If everything is correct, commit the code to **DEV Branch** and move the task in
 
 ## Code Standards
 
+This project follows regular HTML, CSS / SASS, and JavaScript standards. All code should be written in accordance with those standards in order to maintain consistency.
+
+For HTML, any non-framework related divs should have end comments. Also, you should run the **atom-beautify** package before committing any HTML code to ensure it's properly formatted.
+
+For CSS / SASS, you should not create unnecessary selectors or nest elements when there is no need for them to be nested.
+
+For JavaScript, you should use the package **linter** with **linter-jshint** in order to ensure any JavaScript code is keeping with standards. No setup is required for JsHint as we use the default recommended configuration.
+
 ## Code Review
+
+No code should make it to any server without being properly code reviewed first. As a rule of thumb, you cannot code review any code you write and it must be code reviewed by another developer.
+
+The general process for code review is as follows:
+
+1. Review the developer's task description to get an idea of what it's about. If needed, talk to the developer for a better explanation.
+2. Check for basic code standard violations (linter warnings, CRLF line endings, etc) and if they provided a test plan (if applicable)
+3. Review the code logic
+3a. If the logic doesn't make sense or if the performance could be drastically improved, send it back to the developer.
+4. Test the code locally
+5. Run through the test plan (if applicable)
+6. If everything works, merge code into Staging.
+7. Retest code on staging as well as the test plan
+8. Move the task to complete
+
+After every weekly sprint, we will archive any task in "complete" in order to keep the board a little cleaner.
