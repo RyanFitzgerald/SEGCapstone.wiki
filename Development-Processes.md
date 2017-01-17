@@ -21,7 +21,7 @@ Before committing, go over the following checklist to ensure everything has been
 3. Code follows proper coding standards (see below)
 4. Code has an associated test plan (if applicable)
 
-If everything is correct, commit the code to *DEV Branch* and move the task in Trello to Code Review. You should *never* commit to Staging or Master directly.
+If everything is correct, commit the code to **DEV Branch** and move the task in Trello to Code Review. You should **never** commit to Staging or Master directly.
 
 ## Code Standards
 
