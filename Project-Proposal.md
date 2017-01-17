@@ -13,17 +13,17 @@ This page contains the proposal for project for SEG4910/11 and briefly outlines 
 
 ### 1. Project Description
 
-The system being built for our capstone project aims to be an all-in-one hub for renovators and contractors. After some discussion with our customer, we found that many contractors have difficult managing their projects and customers. They spend much of their time on tasks related to the project itself, so the added burden of managing all customer and project documents adds up fairly quickly.
+The system being built for our capstone project aims to be an all-in-one hub for renovators and contractors. After some discussion with our customer, we found that many contractors have difficulty managing their projects and customers. They spend much of their time on tasks related to the project itself, so the added burden of managing all customer and project documents adds up fairly quickly.
 
 With our system, we want to provide a central hub that serves as a one stop shop for everything a contractor or any other employees would require. Instead of keeping large amounts of paper records and having to go through them, they can access the site that will provide all of that for them with a single search. There would exist a central storage for all customer and project information (on the cloud), where it can be accessed from anywhere and backed up in a safer way through an easy to use interface. Although storing the information is important and one of the main tasks, the area of focus for this project is HOW individuals will be able to access the information and in what capacity. In addition to storage, the system will also be able to automatically interact with customers, such as sending invoices, updates on projects, contracts, online surveys when the project is complete, etc.
 
 Different employees at the company will interact with the system in different capacities and therefore will have varying levels of access, for example:
 
-- Owner (client) : will be able to access every portion of the system and all associated information to easily look up any topic, customer, or project that's been stored
-- Office administrators : be able to easily look up old projects and customer information in case there is a need to contact
-- Accountants : access project information related to costs (i.e. cost of materials, how much the customer was quoted, etc)
-- Sales : be able to pull up information from past projects, such as client addresses (in case potential clients want to see the work in person), images of old projects, etc.
-- Installers : be able to add notes to each customer / project file as it progresses
+- **Owner (client)** : will be able to access every portion of the system and all associated information to easily look up any topic, customer, or project that's been stored
+- **Office administrators** : be able to easily look up old projects and customer information in case there is a need to contact
+- **Accountants** : access project information related to costs (i.e. cost of materials, how much the customer was quoted, etc)
+- **Sales** : be able to pull up information from past projects, such as client addresses (in case potential clients want to see the work in person), images of old projects, etc.
+- **Installers** : be able to add notes to each customer / project file as it progresses
 
 ### 2. Team Members and Roles
 
@@ -41,13 +41,13 @@ David will be taking on the role of Business Analyst and Developer. He will also
 
 ### 3. Project Objectives
 
-The main project objectives are to streamline the workflow for the contractor and his employees. We want to greatly reduce time spent on rudimentary administrative tasks so everyone can better spend their time elsewhere. We also want everyone to be able to access any and all information at the click of the bottom so they no longer need to go through old paperwork which is rather time consuming as well.
+The main project objectives are to streamline the workflow for the contractor and his employees. We want to greatly reduce time spent on rudimentary administrative tasks so everyone can better spend their time elsewhere. We also want everyone to be able to access any and all information at the click of a button so that they no longer need to go through old paperwork which is time consuming.
 
-This project will be classified as a success if we can deliver a project that the company (client) uses and ultimately can say they save time in their day-to-day work by having access to the stored information online and if that saved time is put towards other tasks.
+This project will be classified as a success if we can deliver a product that the company (client) can use as a productivity tool. If we can get the company to say that our product has saved them a considerable amount of time and effort during their daily tasks, then we would be very proud of the product we built.
 
 ### 4. Expected Architecture
 
-The expected architecture for this project is as follows:
+The expected architecture for this project is as follows: (TBD)
 
 #### Front-End
 
@@ -63,7 +63,7 @@ The server will be hosted on a Digital Ocean droplet or Heroku instance with the
 
 ### 5. Anticipated Risks
 
-Engineering challenges associated with this project will primarily be around the storage, security, and redundancy of data. Since there will be a large number of projects stored (as well as associated data such as pictures, etc), the system will most likely require a great deal of storage. With the large storage, it will still need to be responsive and be able to performance well and in an acceptable amount of time. Moreover, since there will be addresses and personal information stored, security must be a factor. Finally, since the employees will begin to rely on the system, it needs to be able to be online all the time, or at least have measures in place to plan for the rare events that it goes offline for any number of reasons.
+Engineering challenges associated with this project will primarily be around the storage, security, and redundancy of data. Since there will be a large number of projects stored (as well as associated data such as pictures, etc), the system will most likely require a great deal of storage. With the large storage, it will still need to be responsive and be able to performance well and in an acceptable amount of time. Moreover, since there will be addresses and personal information stored, security concerns will be a factor. Finally, since the employees will begin to rely on the system, it needs to be able to be online at all times, or at least have measures in place to plan for the rare events that it goes offline for any number of reasons.
 
 ### 6. Legal and Social Issues
 
