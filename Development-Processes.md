@@ -8,9 +8,11 @@ See [Development Environments]() for more information on this topic.
 
 All commits should have the following title "[card id] - [task title]" where card id is the Trello card ID (for easy reference later on) and task title is the title of the Trello card. The commit message itself should describe what was done in a little more detail. Once the task has been committed, move the associated card to code review so it can be reviewed by another developer.
 
-By default, Trello cards don't show IDs, so you can use a Chrome bookmarklet to unhide the hidden ID class. In order to use the bookmarklet, drag the link below into the browser favourites bar to save it.
+By default, Trello cards don't show IDs, so you can use a Chrome bookmarklet to unhide the hidden ID class. In order to use the bookmarklet, create a new bookmark with the following:
 
-[Trello Bookmarklet](javascript:(function(){$(".card-short-id").removeClass("hide")})())
+    javascript:(function(){$(".card-short-id").removeClass("hide")})()
+
+Once viewing the Trello board, click the bookmarklet to reveal the IDs.
 
 ## Code Standards
 
