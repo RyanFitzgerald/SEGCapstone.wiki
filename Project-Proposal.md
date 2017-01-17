@@ -71,4 +71,4 @@ There should not be any legal and social issues associated with the project, wit
 
 ### 7. Initial Plans
 
-The initial plan
+The initial plan for this project is to finalize our requirements with the client, then proceed with some basic wireframing. Once the client is happy with the high-level wireframes, we will begin to develop the front-end. After the front-end has been finalized, we will begin the bulk of the work, which will be the development of the back-end and server infrastructure. 
