@@ -14,7 +14,7 @@ Contains all the links that relate to this project for easy access. For example,
 
 ### [Development Processes](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Development-Processes)
 
-Explains the development processes utilized throughout this project.
+Explains the development processes utilized throughout this project. These processes provide standards to improve the uniformity of the project.
 
 ### [Development Environments](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Development-Environments)
 
