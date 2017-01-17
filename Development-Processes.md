@@ -19,7 +19,7 @@ Once viewing the Trello board, click the bookmarklet to reveal the IDs.
 Before committing, go over the following checklist to ensure everything has been completed:
 
 1. Everything in the task description has been completed
-2. Code users LF line endings and not CRLF
+2. Code uses LF line endings and not CRLF
 3. Code follows proper coding standards (see below)
 4. Code has an associated test plan (if applicable)
 
