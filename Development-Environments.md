@@ -14,7 +14,9 @@ Explains the development environments used throughout this project and how they 
 
 ### 1. Deployment Process
 
-This is our deployment process
+This is detailed graphical representation of our deployment process:
+
+![DeploymentProcess](https://trello-attachments.s3.amazonaws.com/5879090b72d5d761e86540c1/794x960/a1f1cbbbfd3eee251154de9c3b3fa8fb/DeploymentDiagramUpdated_Rev2.png)
 
 ### 2. Branches
 
