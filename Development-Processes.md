@@ -2,7 +2,7 @@
 
 General development will be done locally on each developers local machines and environments. All local environments are setup to mirror servers as close as possible. Once a feature has been developed, it will be committed (see guidelines below) and code reviewed (see guidelines below). If that passes inspection, it will be pushed and automatically built in a staging environment to be tested on a server (in case anything breaks from Windows to Linux) and once that's complete, it will be pushed to production.
 
-We will work in sprints of **one week** in length (following the SCRUM process), starting on Monday and ending on Sunday. Each week, meetings regarding the upcoming sprint will be held. The discussions from such meetings will determine the tasks that get promoted from the backlog to upcoming sprint.
+We will work in sprints of **one week** in length (following the SCRUM process), starting on Monday and ending on Sunday. Each week, meetings regarding the upcoming sprint will be held. The discussions from such meetings will determine the tasks that get promoted from the backlog to the upcoming sprint.
 
 See [Development Environments]() for more information on this topic.
 
