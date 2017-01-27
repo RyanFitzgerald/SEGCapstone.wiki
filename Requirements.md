@@ -1,16 +1,16 @@
 ## Outline
-1. [Functional Requirements](#1-functional-requirements)
-2. [Non-Functional Requirements](#2-non-functional-requirements)
+1. [System Requirements](#1-system-requirements)
+2. [User Requirements](#2-user-requirements)
 3. [Use Case Scenarios](#3-use-case-scenarios)
 
-### 1. Functional Requirements
+### 1. System Requirements
 #### Requirement 1
 (description)
 
 #### Requirement 2
 (description)
 
-### 2. Non-Functional Requirements
+### 2. User Requirements
 #### Requirement 1
 (description)
 
