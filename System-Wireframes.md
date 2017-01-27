@@ -18,7 +18,7 @@ _Customer page will be a single page application. Contact information, contracts
 [wireframe here]
 
 ## Company Settings Page
-_Edit basic account information_
+_Edit settings pertaining to the company_
 
 ## Add-ons Page
 _Allows use to choose custom add-ons or use pre-existing add-ons in the system (e.g. surveys, general promotions, etc.)_
