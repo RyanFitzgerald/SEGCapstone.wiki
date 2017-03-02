@@ -14,8 +14,27 @@ This page contains a full list of features to be implemented into the system. Th
 
 ### 1. Full Feature List
 
+##### Project Features
+##### Customer Features
+##### Other Features
+
 ### 2. Feature Prioritization
 #### 2a. MVP Release Features
+
+##### Project Features
+##### Customer Features
+##### Other Features
+
 #### 2b. Summer Release Features
+
+##### Project Features
+##### Customer Features
+##### Other Features
+
 #### 2c. Final Release Features
+
+##### Project Features
+##### Customer Features
+##### Other Features
+
 #### 2d. Additional Features
