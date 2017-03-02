@@ -21,7 +21,7 @@ This page contains a full list of features to be implemented into the system. Th
 ### 2. Feature Prioritization
 #### 2a. MVP Release Features
 
-**Estimated Release Date: ** April 1, 2017
+*Estimated Release Date: April 1, 2017*
 
 ##### Project Features
 ##### Customer Features
@@ -29,7 +29,7 @@ This page contains a full list of features to be implemented into the system. Th
 
 #### 2b. Summer Release Features
 
-**Estimated Release Date: ** July 1, 2017
+*Estimated Release Date: July 1, 2017*
 
 ##### Project Features
 ##### Customer Features
@@ -37,7 +37,7 @@ This page contains a full list of features to be implemented into the system. Th
 
 #### 2c. Final Release Features
 
-**Estimated Release Date: ** October 1, 2017
+*Estimated Release Date: October 1, 2017*
 
 ##### Project Features
 ##### Customer Features
