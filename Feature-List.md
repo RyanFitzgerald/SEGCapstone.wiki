@@ -3,11 +3,12 @@ This page contains a full list of features to be implemented into the system. Th
 ## Outline
 1. [Full Feature List](#1-full-feature-list)
 2. [Feature Prioritization](#2-feature-prioritization)
+    2a. [MVP Release Features](#2a-mvp-relesae-features)
 
 ### 1. Full Feature List
 
 ### 2. Feature Prioritization
-#### 2a. MVP Release Features (~April 1)
-#### 2b. Summer Release Features (~July 1)
-#### 2c. Final Release Features (~October 1)
+#### 2a. MVP Release Features
+#### 2b. Summer Release Features
+#### 2c. Final Release Features
 #### 2d. Additionals (If time permits)
