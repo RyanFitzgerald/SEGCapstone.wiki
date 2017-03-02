@@ -15,8 +15,28 @@ This page contains a full list of features to be implemented into the system. Th
 ### 1. Full Feature List
 
 ##### Project Features
+
+* Search projects (old or new) with filters
+* View project status / state
+* View project materials
+* View project photos
+* View project information (location, salesman, etc)
+* Add project notes
+* Attach PDFs with keywords to search
+
 ##### Customer Features
+
+* View customer information
+* View contract
+* Add customer notes
+* Contact customer
+* View associated projects (one or more)
+
 ##### Other Features
+
+* Send user survey once project is complete
+* Send user referral information once project is complete
+* Create new users and choose their access level
 
 ### 2. Feature Prioritization
 #### 2a. MVP Release Features
