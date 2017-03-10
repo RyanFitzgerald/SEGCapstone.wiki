@@ -55,6 +55,10 @@ This page contains a full list of features to be implemented into the system. Th
 * Search customer
 * Filter customer results
 * Delete customer
+* Add user
+* Delete user
+* Edit user settings
+* Basic user authentication
 
 ##### Project Features
 ##### Customer Features
