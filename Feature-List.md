@@ -43,6 +43,19 @@ This page contains a full list of features to be implemented into the system. Th
 
 *Estimated Release Date: April 1, 2017*
 
+* Add project (with basic info)
+* Add project photos
+* Add project contract
+* Edit project
+* Delete project
+* Search projects
+* Filter project results
+* Add customer (with basic info)
+* Edit customer
+* Search customer
+* Filter customer results
+* Delete customer
+
 ##### Project Features
 ##### Customer Features
 ##### Other Features
