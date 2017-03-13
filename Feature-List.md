@@ -37,6 +37,7 @@ This page contains a full list of features to be implemented into the system. Th
 * Send user survey once project is complete
 * Send user referral information once project is complete
 * Create new users and choose their access level
+* Search customers or projects based on map location
 
 ### 2. Feature Prioritization
 #### 2a. MVP Release Features
