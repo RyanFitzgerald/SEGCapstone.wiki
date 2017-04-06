@@ -1,1 +1,1 @@
-user manual
+This is the future home of the user manual for the system.
