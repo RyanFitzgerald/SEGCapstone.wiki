@@ -16,34 +16,50 @@ This page contains a full list of features to be implemented into the system. Th
 
 ##### Project Features
 
-* Search projects (old or new) with filters
-* View project status / state
-* View project materials
-* View project photos
-* View project information (location, salesman, etc)
-* Add project notes
-* Attach PDFs with keywords to search
+* View project
+* Add project
+* Delete project
+* Edit project details
+* Add / Edit contract
+* Add / Edit salesmen
+* Add / Edit installer(s)
+* Add / Edit project photos
+* Add / Edit project notes
+* Add / Edit project file
+* Add / Edit project lead origin (i.e. where it came from, such as newspaper ad)
+* Change project status (no further edits can be made after set to "Complete")
+* Search by project name
+* Search by project location
+* Search by installer(s)
+* Search by salesmen
+* Search by status
+* Get location easily (i.e. link to Google maps)
 
-##### Customer Features
+##### Client Features
 
-* View customer information
-* View contract
-* Add customer notes
-* Contact customer
-* View associated projects (one or more)
+* View client
+* Add client
+* Edit client details
+* Delete client
+* Add client notes
+* Get contact information quickly (i.e. link to Google maps or use tel: as link)
+* View associated projects
 
-##### Other Features
+##### Other Features (prioritized based on time)
 
+* End to end encryption
+* Generate salesmen reports
 * Send user survey once project is complete
 * Send user referral information once project is complete
 * Create new users and choose their access level
 * Search customers or projects based on map location
 * Sockets.io chat feature between users
+* Add materials for projects
 
 ### 2. Feature Prioritization
 #### 2a. MVP Release Features
 
-*Estimated Release Date: April 1, 2017*
+*Estimated Release Date: April 7, 2017*
 
 * Add project (with basic info)
 * Add project photos
@@ -51,35 +67,22 @@ This page contains a full list of features to be implemented into the system. Th
 * Edit project
 * Delete project
 * Search projects
-* Filter project results
+* Filter project search results
 * Add customer (with basic info)
 * Edit customer
 * Search customer
 * Filter customer results
 * Delete customer
-* Add user
-* Delete user
-* Edit user settings
-* Basic user authentication
-
-##### Project Features
-##### Customer Features
-##### Other Features
 
 #### 2b. Summer Release Features
 
 *Estimated Release Date: July 1, 2017*
 
-##### Project Features
-##### Customer Features
-##### Other Features
+TBD
 
 #### 2c. Final Release Features
 
 *Estimated Release Date: October 1, 2017*
 
-##### Project Features
-##### Customer Features
-##### Other Features
+TBD
 
-#### 2d. Additional Features
