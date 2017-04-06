@@ -4,7 +4,7 @@ This page contains the most up-to-date schema used by the system. It will be upd
 
 ## Schema Diagram
 
-![Database Schema](https://www.dropbox.com/s/wqhqpukea9forxq/Database.jpg?dl=0)
+![Database Schema](https://www.dropbox.com/s/wqhqpukea9forxq/Database.jpg)
 
 _Last Updated: April 6, 2017_
 
