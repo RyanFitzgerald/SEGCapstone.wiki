@@ -24,6 +24,14 @@ Explains the development environments used throughout this project and how they 
 
 Explains the general architecture for the system that was developed for this project.
 
+### [Feature List](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Feature-List)
+
+Lists all the proposed features of the system.
+
+### [Database Schema](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Database-Schema)
+
+Shows the most up-to-date version of the database schema.
+
 ### [User Manual](https://github.com/RyanFitzgerald/SEGCapstone/wiki/User-Manual)
 
 Explains how the system works for the end user.
