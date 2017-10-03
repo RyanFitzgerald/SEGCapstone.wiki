@@ -28,6 +28,10 @@ Explains the general architecture for the system that was developed for this pro
 
 Explains each release / milestone and the features associated with them.
 
+### [Quality Assurance Report](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Quality-Assurance-Report)
+
+Showcases all tests needed for the system and their current state (pass / fail).
+
 ### [Database Schema](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Database-Schema)
 
 Shows the most up-to-date version of the database schema.
