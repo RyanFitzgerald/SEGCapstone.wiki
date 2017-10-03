@@ -24,9 +24,9 @@ Explains the development environments used throughout this project and how they 
 
 Explains the general architecture for the system that was developed for this project.
 
-### [Feature List](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Feature-List)
+### [Project Plan](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Project-Plan)
 
-Lists all the proposed features of the system.
+Explains each release / milestone and the features associated with them.
 
 ### [Database Schema](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Database-Schema)
 
