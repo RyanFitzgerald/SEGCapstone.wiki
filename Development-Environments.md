@@ -56,17 +56,20 @@ This server will have automated tests run after every merge and if completed suc
 
 ### 4. Languages and Distributions
 
-The following section will go over the languages and distributions used, as well as their associated versions.
+The following section will go over the languages and distributions used.
 
 #### i. Front End
 
-- Bootstrap : version X
-- ReactJS : version X
+- ReactJS
+- JavaScript
+- HTML
+- SASS / CSS
 
 #### ii. Back End
 
-- Node.js : version X
-- Express.js : version X
+- Node.js
+- Express.js
+- MongoDB
 
 #### iii. Server
 
