@@ -24,6 +24,10 @@ Explains the development environments used throughout this project and how they 
 
 Explains the general architecture for the system that was developed for this project.
 
+### [System Design Interaction Examples](https://github.com/RyanFitzgerald/SEGCapstone/wiki/System-Design-Interaction-Examples)
+
+Shows example design interactions for major system components.
+
 ### [Project Plan](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Project-Plan)
 
 Explains each release / milestone and the features associated with them.
