@@ -1,20 +1,6 @@
-```
-Root
--- client
----- build
----- public
----- src
------- components
--------- clients
--------- projects
------- containers
--- server
----- controllers
----- data
----- handlers
----- models
----- routes
-```
+![Overview](https://i.imgur.com/TJuLRgr.jpg)
+
+The application is split into 2 major components, the client and the server architecture. These are depicted separately below:
 
 ## Root
 
