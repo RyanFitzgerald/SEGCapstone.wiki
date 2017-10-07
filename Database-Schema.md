@@ -4,8 +4,6 @@ This page contains the most up-to-date schema used by the system. It will be upd
 
 ## Schema Diagram
 
-![Database Schema](http://i64.tinypic.com/1zziasn.jpg)
+![Database Schema](https://i.imgur.com/KvqFWoR.jpg)
 
-_Last Updated: April 6, 2017_
-
-## Schema SQL
+_Last Updated: October 7, 2017_
