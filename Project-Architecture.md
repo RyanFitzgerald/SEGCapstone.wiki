@@ -7,6 +7,7 @@
 
 ## Client Diagram
 
+![Client Diagram](https://i.imgur.com/undefined.jpg)
 
 # Detailed Breakdown
 
