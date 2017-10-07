@@ -1,19 +1,19 @@
 ```
 Root
-- client
--- build
--- public
--- src
---- components
----- clients
----- projects
---- containers
-- server
--- controllers
--- data
--- handlers
--- models
--- routes
+-- client
+---- build
+---- public
+---- src
+------ components
+-------- clients
+-------- projects
+------ containers
+-- server
+---- controllers
+---- data
+---- handlers
+---- models
+---- routes
 ```
 
 ## Root
