@@ -3,7 +3,9 @@
 ## Application Structure
 ![Overview](https://i.imgur.com/TJuLRgr.jpg)
 
-## Project Diagram
+## Server Diagram
+
+![Server Diagram](https://i.imgur.com/ivNqplQ.jpg)
 
 ## Client Diagram
 
