@@ -21,6 +21,153 @@ The client is based on React.js and runs it's own server when in development, ho
 
 ## Root
 
+The root of the application simply contains our `package.json` file with all necessary development and production dependencies for the server side. It also contains config files for Travis CI, Heroku, Git, and ESLint. The root is also where you can run your necessary NPM scripts to start the necessary environments, such as `npm run watch` to start both the client and the server in development mode.
+
 ## Client
 
-## Project
+### Build
+
+### Public
+
+### Src
+
+* **api.js**
+
+   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+
+* **index.js**
+
+   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+
+   #### Containers
+
+* **App.js**
+
+   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+
+* **Client.js**
+
+   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+
+* **Project.js**
+
+   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+
+   #### Components
+
+* **Header.js**
+
+   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+
+* **Home.js**
+
+   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+
+* **Loading.js**
+
+   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+
+* **Map.js**
+
+   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+
+* **NoMatch.js**
+
+   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+
+* **PikadayWrapper.js**
+
+   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+
+* **TagSelectorWrapper.js**
+
+   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+
+
+* **Client Components**
+
+   * **Add.js**
+
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+
+   * **Directory.js**
+
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+
+   * **Edit.js**
+
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+
+   * **Note.js**
+
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+
+   * **Overview.js**
+
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+
+   * **Submenu.js**
+
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+
+   * **View.js**
+
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+
+* **Project Components**
+
+   * **Add.js**
+
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+
+   * **CostUpdate.js**
+
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+
+   * **Directory.js**
+
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+
+   * **Edit.js**
+
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+
+   * **File.js**
+
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+
+   * **Note.js**
+
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+
+   * **Overview.js**
+
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+
+   * **Photo.js**
+
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+
+   * **Product.js**
+
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+
+   * **Submenu.js**
+
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+
+   * **View.js**
+
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+
+## Server
+
+### Controllers
+
+### Data
+
+### Handlers
+
+### Models
+
+### Routes
