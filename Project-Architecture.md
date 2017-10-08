@@ -43,7 +43,7 @@ The folder contains the bulk of the React.js code including all components and c
 
    This file contains all functions that are called throughout the React view that interface with the server API. The only dependency for this file is `axios` which makes the actual requests to the server API endpoints.
 
-   The functions available through this file when imported are:
+   The functions available through this file are:
    * getClients(query, page) - Returns a client JSON list based on an optional query and page number
    * getClient(id) - Returns all details about a specific client given their ID
    * addClient(client) - Adds a new client to the database based on the client object provided
