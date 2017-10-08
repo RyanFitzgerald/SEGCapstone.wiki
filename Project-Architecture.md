@@ -130,77 +130,77 @@ The folder contains the bulk of the React.js code including all components and c
 
    * **Add.js**
 
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+      This component contains the Add Client page for the application and does not have any APIs to be accessed by other components or containers. It makes all necessary calls to the server API through means of the `api.js` file described above.
 
    * **Directory.js**
 
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+      This component contains the Client Directory page for the application and does not have any APIs to be accessed by other components or containers. It makes all necessary calls to the server API through means of the `api.js` file described above.
 
    * **Edit.js**
 
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+      This component contains the Edit Client page for the application and does not have any APIs to be accessed by other components or containers. It makes all necessary calls to the server API through means of the `api.js` file described above.
 
    * **Note.js**
 
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+      This component contains the Add Client Note page for the application and does not have any APIs to be accessed by other components or containers. It makes all necessary calls to the server API through means of the `api.js` file described above.
 
    * **Overview.js**
 
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+      This component contains the Client overview page (when you first visit the client tab) for the application and does not have any APIs to be accessed by other components or containers. It makes all necessary calls to the server API through means of the `api.js` file described above.
 
    * **Submenu.js**
 
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+      This component contains the submenu for client-related components in the application and does not have any APIs to be accessed by other components or containers. It makes all necessary calls to the server API through means of the `api.js` file described above.
 
    * **View.js**
 
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+      This component contains the Client view page for the application and does not have any APIs to be accessed by other components or containers. It makes all necessary calls to the server API through means of the `api.js` file described above.
 
 * **Project Components**
 
    * **Add.js**
 
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+      This component contains the Add Project page for the application and does not have any APIs to be accessed by other components or containers. It makes all necessary calls to the server API through means of the `api.js` file described above.
 
    * **CostUpdate.js**
 
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+      This component contains the Add Project Cost Update page for the application and does not have any APIs to be accessed by other components or containers. It makes all necessary calls to the server API through means of the `api.js` file described above.
 
    * **Directory.js**
 
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+      This component contains the Project Directory page for the application and does not have any APIs to be accessed by other components or containers. It makes all necessary calls to the server API through means of the `api.js` file described above.
 
    * **Edit.js**
 
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+      This component contains the Edit Project page for the application and does not have any APIs to be accessed by other components or containers. It makes all necessary calls to the server API through means of the `api.js` file described above.
 
    * **File.js**
 
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+      This component contains the Add Project File page for the application and does not have any APIs to be accessed by other components or containers. It makes all necessary calls to the server API through means of the `api.js` file described above.
 
    * **Note.js**
 
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+      This component contains the Add Project Note page for the application and does not have any APIs to be accessed by other components or containers. It makes all necessary calls to the server API through means of the `api.js` file described above.
 
    * **Overview.js**
 
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+      This component contains the Project Overview page (when you first visit the project tab) for the application and does not have any APIs to be accessed by other components or containers. It makes all necessary calls to the server API through means of the `api.js` file described above.
 
    * **Photo.js**
 
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+      This component contains the Add Project Photo page for the application and does not have any APIs to be accessed by other components or containers. It makes all necessary calls to the server API through means of the `api.js` file described above.
 
    * **Product.js**
 
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+      This component contains the Add Project Product page for the application and does not have any APIs to be accessed by other components or containers. It makes all necessary calls to the server API through means of the `api.js` file described above.
 
    * **Submenu.js**
 
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+      This component contains the submenu for project-related components in the application and does not have any APIs to be accessed by other components or containers. It makes all necessary calls to the server API through means of the `api.js` file described above.
 
    * **View.js**
 
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+      This component contains the Project View page for the application and does not have any APIs to be accessed by other components or containers. It makes all necessary calls to the server API through means of the `api.js` file described above.
 
 ## Server
 
