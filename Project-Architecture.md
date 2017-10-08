@@ -25,11 +25,19 @@ The root of the application simply contains our `package.json` file with all nec
 
 ## Client
 
+The client portion of the application contains all "view" related code that is served to the client. It uses React and therefore in production, it is served statically via Express.js.
+
 ### Build
+
+The build folder is simply the resulting static build of the client folder. It is built using the command `npm run build` from within the client folder.
 
 ### Public
 
+The public simply contains all public / static assets used by the view. This includes the main `index.html` that react uses to render on as well as SCSS, CSS, and some minor static JS.
+
 ### Src
+
+The folder contains the bulk of the React.js code including all components and containers that are used throughout the application.
 
 * **api.js**
 
