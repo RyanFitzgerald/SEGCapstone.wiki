@@ -72,7 +72,7 @@ The folder contains the bulk of the React.js code including all components and c
 
 * **App.js**
 
-   The App container is the outer-most container that wraps the entire application. It is called by `index.js` mentioned above and also has no associated API, it is simply rendered to the user.
+   The App container is the outer-most container that wraps the entire application. It is called by `index.js` mentioned above and also has no associated API, it is simply rendered to the user. All of these containers have React and ReactDOM as dependencies with some also having React Router and various others.
 
 * **Client.js**
 
@@ -96,34 +96,35 @@ The folder contains the bulk of the React.js code including all components and c
 
    #### Components
 
+   This folder contains all the components that get rendered within the application. All of these components have React and ReactDOM as dependencies with some also having React Router and various others. When any components are rendered, the `setActiveTab()` function is called from the props to update it accordingly.
+
 * **Header.js**
 
-   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+   This component contains the Header for the application and does not have any APIs to be accessed by other components or containers.
 
 * **Home.js**
 
-   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+   This component contains the Home page (after first login) for the application and does not have any APIs to be accessed by other components or containers.
 
 * **Loading.js**
 
-   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+   This component contains the Loading page for the application and does not have any APIs to be accessed by other components or containers.
 
 * **Map.js**
 
-   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+   This component contains the Map for the application and does not have any APIs to be accessed by other components or containers.
 
 * **NoMatch.js**
 
-   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+   This component contains the 404 page for the application and does not have any APIs to be accessed by other components or containers.
 
 * **PikadayWrapper.js**
 
-   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+   This component contains the Pikaday module wrapper for the application and does not have any APIs to be accessed by other components or containers.
 
 * **TagSelectorWrapper.js**
 
-   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
-
+   This component contains the TagSelector module wrapper for the application and does not have any APIs to be accessed by other components or containers.
 
 * **Client Components**
 
