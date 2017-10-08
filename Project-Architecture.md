@@ -204,7 +204,11 @@ The folder contains the bulk of the React.js code including all components and c
 
 ## Server
 
+The server portion of the application contains all "model" and "controller" related code; that is, it mainly handles backend logic and interacts with the MongoDB database. It uses Node.js as well as Express.js primarily.
+
 ### Controllers
+
+This folder contains all controller logic that interact with the associated models.
 
 * **clientController.js**
 
@@ -248,56 +252,67 @@ The folder contains the bulk of the React.js code including all components and c
 
 ### Data
 
+This folder simply contains the logic that can be used to either populate or remove sample data from the database for testing purposes. To add the data, simply run `npm run data:add` and to remove, simply run `npm run data:remove`.
+
 ### Handlers
+
+This folder contains all handler logic used throughout the backend (server) portion of the application.
 
 * **errorHanlders.js**
 
-   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+   This file contains all handlers relating to errors within the application. The available functions are:
+
+   * catchErrors(fn) - This catches errors involved with async / await functionality
+   * notFound(req, res, next) - This catches any route that is not found and serves a 404 before passing it along
+   * developmentErrors(err, req, res, next) - If in development, this will show more descriptive errors
+   * productionErrors(err, req, res, next) - If in production, this will reduce what is shown as errors occur
 
 ### Models
 
+This folder contains all the model logic used throughout the backend and by the associated controllers.
+
 * **Client.js**
 
-   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+   This contains the schema for Clients.
 
 * **ClientNote.js**
 
-   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+   This contains the schema for Client Notes.
 
 * **CostUpdate.js**
 
-   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+   This contains the schema for Project Cost Updates.
 
 * **File.js**
 
-   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+   This contains the schema for Project Files.
 
 * **Photo.js**
 
-   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+   This contains the schema for Project Photos.
 
 * **Product.js**
 
-   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+   This contains the schema for Project Products.
 
 * **Project.js**
 
-   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+   This contains the schema for Projects.
 
 * **ProjectNote.js**
 
-   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+   This contains the schema for Project Notes.
 
 * **Type.js**
 
-   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+   This contains the schema for Project Types.
 
 * **User.js**
 
-   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+   This contains the schema for Users.
 
 ### Routes
 
 * **index.js**
 
-   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+   This file contains all server API endpoints and sends them to the appropriate controller logic once hit.
