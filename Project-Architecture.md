@@ -212,43 +212,75 @@ This folder contains all controller logic that interact with the associated mode
 
 * **clientController.js**
 
-   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+   This file contains the controller logic for interacting with the Client model. It exposes the following functions to the Express router:
+
+   * getClients(req, res) - Gets all clients based on request parameters
+   * getClient(req, res) - Gets a specific client based on request parameters
+   * addClient(req, res) - Adds a new client based on request parameters
+   * editClient(req, res) - Updates a client based on request parameters
+   * deleteClient(req, res) - Deletes a client based on request parameters
 
 * **clientNoteController.js**
 
-   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+   This file contains the controller logic for interacting with the Client Notes model. It exposes the following function to the Express router:
+
+   * addNote(req, res) - Adds a client note based on request parameters
 
 * **costUpdateController.js**
 
-   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+   This file contains the controller logic for interacting with the Cost Update model. It exposes the following function to the Express router:
+
+   * addUpdate(req, res) - Adds a project update based on request parameters
 
 * **fileController.js**
 
-   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+   This file contains the controller logic for interacting with the File model. It exposes the following functions to the Express router:
+
+   * uploadFile() - Runs the given file through the `multer` dependency (which filters as required)
+   * write(req, res, next) - Renames the file using `uuid` and writes it to a specific directory
+   * addFile(req, res) - Adds the resulting file to the database with all associated data
 
 * **photoController.js**
 
-   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+   This file contains the controller logic for interacting with the Photo model. It exposes the following functions to the Express router:
+
+   * uploadPhoto() - Runs the given photo through the `multer` dependency (which filters as required)
+   * resize(req, res, next) - Renames the photo using `uuid`, resizes it using `jump`, and writes it to a specific directory
+   * addPhoto(req, res) - Adds the resulting file to the database with all associated data
 
 * **productController.js**
 
-   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+   This file contains the controller logic for interacting with the Product model. It exposes the following function to the Express router:
+
+   * addProduct(req, res) - Adds a project product based on request parameters
 
 * **projectController.js**
 
-   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+   This file contains the controller logic for interacting with the Project model. It exposes the following function to the Express router:
+
+   * getProjects(req, res) - Gets all projects based on request parameters
+   * getProject(req, res) - Gets a specific project based on request parameters
+   * addProject(req, res) - Adds a new project based on request parameters
+   * editProject(req, res) - Updates a project based on request parameters
+   * deleteProject(req, res) - Deletes a project based on request parameters
 
 * **projectNoteController.js**
 
-   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+   This file contains the controller logic for interacting with the Project Note model. It exposes the following function to the Express router:
+
+   * addNote(req, res) - Adds a project note based on request parameters
 
 * **typeController.js**
 
-   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+   This file contains the controller logic for interacting with the Type model. It exposes the following function to the Express router:
+
+   * getTypes(req, res) - Retrieves all project types
 
 * **userController.js**
 
-   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+   This file contains the controller logic for interacting with the User model. It exposes the following function to the Express router:
+
+   * getUser(req, res) - Returns the user information based on request parameters
 
 ### Data
 
