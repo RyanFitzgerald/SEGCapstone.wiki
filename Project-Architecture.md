@@ -41,7 +41,26 @@ The folder contains the bulk of the React.js code including all components and c
 
 * **api.js**
 
-   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+   This file contains all functions that are called throughout the React view that interface with the server API. The only dependency for this file is `axios` which makes the actual requests to the server API endpoints.
+
+   The functions available through this file when imported are:
+   * getClients(query, page) - Returns a client JSON list based on an optional query and page number
+   * getClient(id) - Returns all details about a specific client given their ID
+   * addClient(client) - Adds a new client to the database based on the client object provided
+   * updateClient(client, id) - Updates an existing client given a new client object and an ID
+   * deleteClient(id) - Deletes a client based on their ID
+   * addClientNote(note) - Adds a new note based on a provided note object (that includes client ID)
+   * getProjects(query, page) - Returns a project JSON list based on an optional query and page number
+   * getProject(id) - Returns all details about a specific project given it's ID
+   * addProject(project) - Adds a new project to the database based on the project object provided
+   * updateProject(project, id) - Updates an existing project given a new project object and an ID
+   * deleteProject(id) - Deletes a project based on it's ID
+   * addProjectNote(note) - Adds a new note based on provided note object (that includes project ID)
+   * addProduct(product) - Adds a new product based on provided product object (that includes project ID)
+   * addUpdate(update) - Adds a new update based on provided update object (that includes project ID)
+   * addPhoto(photo) - Adds a new photo based on provided photo object (that includes project ID)
+   * addFile(file) - Adds a new file based on provided file object (that includes project ID)
+   * getTypes() - Returns a JSON list of all types
 
 * **index.js**
 
