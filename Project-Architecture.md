@@ -64,21 +64,35 @@ The folder contains the bulk of the React.js code including all components and c
 
 * **index.js**
 
-   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+   This file servers as the render point for the React app. It does not have any APIs associated with it and has React, ReactDOM, React Router, and Font-Awesome as dependencies.
 
    #### Containers
 
+   This folder contains all containers that wrap the application.
+
 * **App.js**
 
-   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+   The App container is the outer-most container that wraps the entire application. It is called by `index.js` mentioned above and also has no associated API, it is simply rendered to the user.
 
 * **Client.js**
 
-   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+   The Client container is the container that wraps all client-related components. It is called by the App container based on defined React Router routes. This container handles state (where applicable) for it's components as well as provides some functions to components within it. The functions provided through props are:
+
+   * setActiveSubTab(tab) - Sets the active class on a given navigation tab
+   * getClients(query, page) - Calls the getClients() API function mentioned above and sets state based on the result
+   * addToClients(client) - Adds a new client to the client state
+   * removeFromClients(id) - Removes a client from the client state
+   * updateClients(client) - Updates the client state for a specific client
 
 * **Project.js**
 
-   Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lobortis pretium molestie. Sed et nisi eu nulla pharetra lobortis in eu lacus. Etiam a velit a ipsum posuere rutrum vitae ac enim.
+    The Project container is the container that wraps all project-related components. It is called by the App container based on defined React Router routes. This container handles state (where applicable) for it's components as well as provides some functions to components within it. The functions provided through props are:
+
+   * setActiveSubTab(tab) - Sets the active class on a given navigation tab
+   * getProjects(query, page) - Calls the getProjects() API function mentioned above and sets state based on the result
+   * addToProjects(project) - Adds a new project to the project state
+   * removeFromProjects(id) - Removes a project from the project state
+   * updateProjects(project) - Updates the project state for a specific project
 
    #### Components
 
