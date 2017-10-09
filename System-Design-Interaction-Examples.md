@@ -1,4 +1,4 @@
-This page contains some example design interaction scenarios relating to our system.
+This page contains some example design interaction scenarios relating to our system. Click the images to enlarge.
 
 ## Add Project
 [![Add Project System Interaction](https://i.imgur.com/EV5Af8L.png)](https://i.imgur.com/EV5Af8L.png)
