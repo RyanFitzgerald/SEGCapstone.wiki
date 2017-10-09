@@ -5,7 +5,8 @@ This Page showcases all tests (automated or manual) associated with quality assu
 * Edit client [passing]
 * Delete client [passing]
 * Filter clients [passing]
-* Verify Google Maps Location [passing]
+* Verify Google Maps location [passing]
+* Verify link between client and project [passing]
 
 ## Project-related Tests
 * Add project [passing]
@@ -14,9 +15,10 @@ This Page showcases all tests (automated or manual) associated with quality assu
 * Filter projects [passing]
 * Add product [passing]
 * Add cost update [passing]
-* Add File [passing]
-* Add Photo [passing]
-* Verify Google Maps Location [passing]
+* Add file [passing]
+* Add photo [passing]
+* Verify Google Maps location [passing]
+* Verify link between client and project [passing]
 
 ## User-related Tests
 * Edit user information [N/A]
