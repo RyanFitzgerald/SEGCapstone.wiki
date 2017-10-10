@@ -25,11 +25,11 @@ This page contains the project plan. It includes all features that are implement
 
 **Features:**
 * **[Completed]** Use of MongoDB for the Model component of MVC architecture instead of PostgreSQL
-* **[Completed]** Add Products to Projects
-* **[Completed]** Add Notes to Projects and Clients
-* **[Completed]** Add Cost Updates to Projects
-* **[Completed]** Add Photos to Projects
-* **[Completed]** Add Files to Projects
+* **[Completed]** Add Products functionality to Projects
+* **[Completed]** Add Notes functionality to Projects and Clients
+* **[Completed]** Add Cost Updates functionality to Projects
+* **[Completed]** Add Photos functionality to Projects
+* **[Completed]** Add Files functionality to Projects
 * **[Completed]** Change Project Status
 * **[Completed]** Pagination of Project and Client directories
 * **[Completed]** Google Maps API used for Project and Client location
