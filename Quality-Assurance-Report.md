@@ -1,5 +1,8 @@
 This Page showcases all tests (automated or manual) associated with quality assurance of our project. As we progress, the level of coverage will increase, as well as additional tests may be added as needed. All tests are broken down into 3 sections: Client-related, Project-related, and User-related. In each section, the tests are also broken down based on the controller used.
 
+"Passing" refers to tests passing via manual or automated tests (indicated beside). Currently, all tests are manual.
+"Failing" refers to tests failing either from the test itself or if the feature is not yet implemented.
+
 ## Client-related Tests [10 / 10 Tests Passing]
 
 ### clientController.js [7 / 7 Tests Passing]
