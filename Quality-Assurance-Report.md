@@ -7,8 +7,11 @@ Individual tests are generated based on functionality inside each corresponding 
 "Failing" refers to tests failing either from the test itself or if the feature is not yet implemented.
 
 *Test plan last executed: October 10, 2017*
+
 *Total Tests Run: 41*
+
 *Total Tests Passed: 33*
+
 *Total Tests Failed: 8*
 
 
