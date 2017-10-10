@@ -4,13 +4,13 @@ This page contains the project plan. It includes all features that are implement
 **Release Date: April 29th 2017**
 
 **Features:**
-* Add, view, edit, delete Projects
-* Add, view, edit, delete Clients
-* Ability to link Clients to Projects
-* Search/filter through a directory of Projects
-* Search/filter through a directory of Clients
-* An operational staging environment open to client
-* Release of the first version of the user interface
+* **[Completed]** Add, view, edit, delete Projects
+* **[Completed]** Add, view, edit, delete Clients
+* **[Completed]** Ability to link Clients to Projects
+* **[Completed]** Search/filter through a directory of Projects
+* **[Completed]** Search/filter through a directory of Clients
+* **[Completed]** An operational staging environment open to client
+* **[Completed]** Release of the first version of the user interface
 
 **Team Development:**
 * Technology training (e.g. Node, React, PostgreSQL, Axios, Pa etc.)
@@ -24,16 +24,16 @@ This page contains the project plan. It includes all features that are implement
 **Release Date: October 13th 2017**
 
 **Features:**
-* Use of MongoDB for the Model component of MVC architecture instead of PostgreSQL
-* Add Products to Projects
-* Add Notes to Projects and Clients
-* Add Cost Updates to Projects
-* Add Photos to Projects
-* Add Files to Projects
-* Change Project Status
-* Pagination of Project and Client directories
-* Google Maps API used for Project and Client location
-* Release of the second version of the user interface
+* **[Completed]** Use of MongoDB for the Model component of MVC architecture instead of PostgreSQL
+* **[Completed]** Add Products to Projects
+* **[Completed]** Add Notes to Projects and Clients
+* **[Completed]** Add Cost Updates to Projects
+* **[Completed]** Add Photos to Projects
+* **[Completed]** Add Files to Projects
+* **[Completed]** Change Project Status
+* **[Completed]** Pagination of Project and Client directories
+* **[Completed]** Google Maps API used for Project and Client location
+* **[Completed]** Release of the second version of the user interface
 
 **Team Development:**
 * Advanced training in Node modules used (e.g. Node, Axios, Mongoose, Passport, etc.)
@@ -47,10 +47,10 @@ This page contains the project plan. It includes all features that are implement
 **Release Date: November 7th 2017 (Date is an educated estimate)**
 
 **Features:**
-* Report Generation
-* User authentication
-* User roles
-* Quality improvements (form validation, fail-safe features, security mechanisms, user interface improvements etc.)
+* **[In Progress]** **[Ryan]** Report Generation
+* **[In Progress]** **[Cody]** User authentication
+* **[In Progress]** **[Cody]** User roles
+* **[In Progress]** **[Ryan]** Quality improvements (form validation, fail-safe features, security mechanisms, user interface improvements etc.)
 
 **Team Development:**
 * Focused engagement of quality assurance activities
@@ -63,11 +63,14 @@ This page contains the project plan. It includes all features that are implement
 **Release Date: December 2nd 2017 (Date is an educated estimate)**
 
 **Features:**
-* Quality improvements
-* Deployment of system to the production environment
+* **[Incomplete]** **[David]** Quality improvements
+* **[Incomplete]** **[Ryan]** Deployment of system to the production environment
 
 **Team Development:**
 * Verified client satisfaction of production release
 * Performed constructive performance evaluations of group members
 * Discussed the lessons learned among group members
 * Performed presentation of the system
+
+**Course Tasks:**
+* **[Incomplete]** **[David]** Construct Quality Assurance presentation
