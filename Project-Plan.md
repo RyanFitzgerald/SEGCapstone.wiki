@@ -47,10 +47,10 @@ This page contains the project plan. It includes all features that are implement
 **Release Date: November 7th 2017 (Date is an educated estimate)**
 
 **Features:**
-* **[In Progress]** **[Ryan]** Report Generation
-* **[In Progress]** **[Cody]** User authentication
-* **[In Progress]** **[Cody]** User roles
-* **[In Progress]** **[Ryan]** Quality improvements (form validation, fail-safe features, security mechanisms, user interface improvements etc.)
+* **[In Progress - Due November 1st]** **[Ryan]** Report Generation
+* **[In Progress - Due November 3rd]** **[Cody]** User authentication
+* **[In Progress - Due November 5th]** **[Cody]** User roles
+* **[In Progress - Due November 7th]** **[Ryan]** Quality improvements (form validation, fail-safe features, security mechanisms, user interface improvements etc.)
 
 **Team Development:**
 * Focused engagement of quality assurance activities
@@ -63,8 +63,8 @@ This page contains the project plan. It includes all features that are implement
 **Release Date: December 2nd 2017 (Date is an educated estimate)**
 
 **Features:**
-* **[Incomplete]** **[David]** Quality improvements
-* **[Incomplete]** **[Ryan]** Deployment of system to the production environment
+* **[Incomplete - Due November 20th]** **[David]** Quality improvements
+* **[Incomplete - Due November 25th]** **[Ryan]** Deployment of system to the production environment
 
 **Team Development:**
 * Verified client satisfaction of production release
@@ -73,4 +73,4 @@ This page contains the project plan. It includes all features that are implement
 * Performed presentation of the system
 
 **Course Tasks:**
-* **[Incomplete]** **[David]** Construct Quality Assurance presentation
+* **[Incomplete - Due November 20th]** **[David]** Construct Quality Assurance presentation
