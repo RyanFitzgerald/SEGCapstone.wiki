@@ -1,7 +1,16 @@
 This Page showcases all tests (automated or manual) associated with quality assurance of our project. As we progress, the level of coverage will increase, as well as additional tests may be added as needed. All tests are broken down into 3 sections: Client-related, Project-related, and User-related. In each section, the tests are also broken down based on the controller used.
 
+Individual tests are generated based on functionality inside each corresponding controller.
+
 "Passing" refers to tests passing via manual or automated tests (indicated beside). Currently, all tests are manual.
+
 "Failing" refers to tests failing either from the test itself or if the feature is not yet implemented.
+
+*Test plan last executed: October 10, 2017*
+*Total Tests Run: 41*
+*Total Tests Passed: 33*
+*Total Tests Failed: 8*
+
 
 ## Client-related Tests [10 / 10 Tests Passing]
 
