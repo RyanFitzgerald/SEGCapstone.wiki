@@ -14,7 +14,7 @@ This Page showcases all tests (automated or manual) associated with quality assu
 * Filter clients [passing]
 * Verify Google Maps location [passing]
 * Verify link between client and project [passing]
-```
+
 ### clientNoteController.js [3 / 3 Tests Passing]
 
 * Get client notes [passing]
