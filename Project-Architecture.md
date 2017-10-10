@@ -5,6 +5,8 @@
 
 The application is structured such that there are 2 main components: the client and the server. The client handles all interactions with the server API and when deployed, it is built and served statically to the user. The server handles all backend logic and api calls made to it.
 
+In general, once the client completes an action, it makes the necessary call to `api.js` (For example, `getClients()`) which in turn makes a request to the server's REST API. The server then returns data to the client in JSON format where the client then uses it as needed.
+
 ## Server Diagram
 
 ![Server Diagram](https://i.imgur.com/ivNqplQ.jpg)
