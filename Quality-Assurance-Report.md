@@ -84,11 +84,11 @@ Individual tests are generated based on functionality inside each corresponding 
 
 ## User-related Tests [0 / 8 Tests Passing]
 
-* Get user [failing]
-* Edit user information [failing]
-* Log in [failing]
-* Log out [failing]
-* Add user [failing]
-* Remove user [failing]
-* Assign user role [failing]
+* Get user [passing]
+* Edit user information [passing]
+* Log in [passing]
+* Log out [passing]
+* Add user [passing]
+* Remove user [passing]
+* Assign user role [passing]
 * Reassign user role [failing]
