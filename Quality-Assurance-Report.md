@@ -12,9 +12,9 @@ Individual tests are generated based on functionality inside each corresponding 
 
 *Total Tests Run: 41*
 
-*Total Tests Passed: 33*
+*Total Tests Passed: 40*
 
-*Total Tests Failed: 8*
+*Total Tests Failed: 1*
 
 
 ## Client-related Tests [10 / 10 Tests Passing]
@@ -82,7 +82,7 @@ Individual tests are generated based on functionality inside each corresponding 
 * Get project types [passing]
 
 
-## User-related Tests [0 / 8 Tests Passing]
+## User-related Tests [7 / 8 Tests Passing]
 
 * Get user [passing]
 * Edit user information [passing]
