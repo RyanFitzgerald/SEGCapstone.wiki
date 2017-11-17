@@ -8,12 +8,86 @@ To trigger the test suites, simply run `npm test` from the server and the client
 
 *Test plan last executed: November 13, 2017*
 
-*Total Tests Run: 41*
+*Total Tests Run: 71*
 
-*Total Tests Passed: 40*
+*Total Tests Passed: 71*
 
-*Total Tests Failed: 1*
+*Total Tests Failed: 0*
 
-## Client-side Tests [10 / 10 Tests Passing]
+*Total Tests Not Running: 5* 
 
-## Server-side Tests [10 / 10 Tests Passing]
+## Client-side Tests [22 / 24 Tests Passing]
+
+## Server-side Tests [49 / 52 Tests Passing]
+
+### clientController.test.js [8/8 Passing]
+- it should GET all the clients [passing]
+- it should NOT GET all the clients with token missing [passing]
+- it should NOT GET all the clients with invalid token [passing]
+- it should not POST a client with a required field missing [passing]
+- it should POST a client [passing]
+- it should GET a client by the given id [passing]
+- it should UPDATE a client by the given id [passing]
+- it should DELETE a client by the given id [passing]
+
+### clientNoteController.test.js [3/3 Passing]
+- it should NOT POST a clientNote with a missing required field [passing]
+- it should POST a clientNote to a client by the given id [passing]
+- it should DELETE a clientNote from a client by the given id [passing]
+
+### costUpdateController.test.js [3/3 Passing]
+- it should NOT POST a costUpdate with a missing required field [passing]
+- it should POST a costUpdate to a project by the given id [passing]
+- it should DELETE a costUpdate from a project by the given id [passing]
+
+### productController.test.js [3/3 Passing]
+- it should NOT POST a product with a missing required field [passing]
+- it should POST a product to a project by the given id [passing]
+- it should DELETE a product from a project by the given id [passing]
+
+### projectController.test.js [8/8 Passing]
+- it should GET all the projects [passing]
+- it should NOT GET all the projects with token missing [passing]
+- it should NOT GET all the projects with invalid token [passing]
+- it should not POST a project with a required field missing [passing]
+- it should POST a project [passing]
+- it should GET a project by the given id [passing]
+- it should UPDATE a project by the given id [passing]
+- it should DELETE a project by the given id [passing]
+
+### projectNoteController.test.js [3/3 Passing]
+- it should NOT POST a projectNote with a missing required field [passing]
+- it should POST a projectNote to a project by the given id [passing]
+- it should DELETE a projectNote from a project by the given id [passing]
+
+### referralController.test.js [5/5 Passing]
+- it should GET all the referrals [passing]
+- it should NOT GET all the referrals with token missing [passing]
+- it should NOT GET all the referrals with invalid token [passing]
+- it should POST a referral [passing]
+- it should DELETE a referral [passing]
+
+### roleController.test.js [3/3 Passing]
+- it should GET all the roles [passing]
+- it should NOT GET all the roles with token missing [passing]
+- it should NOT GET all the roles with invalid token [passing]
+
+### typeController.test.js [3/3 Passing]
+- it should GET all the types [passing]
+- it should NOT GET all the types with token missing [passing]
+- it should NOT GET all the types with invalid token [passing]
+
+### userController.test.js [8/8 Passing]
+- it should GET all the users [passing]
+- it should NOT GET all the users with token missing [passing]
+- it should NOT GET all the users with invalid token [passing]
+- it should not POST a user with a required field missing [passing]
+- it should POST a user [passing]
+- it should GET a user by the given id [passing]
+- it should UPDATE a user by the given id [passing]
+- it should DELETE a user by the given id [passing]
+
+### statsController.test.js [0/3 Passing]
+- it should GET all project stats [not running]
+- it should GET all client stats [not running]
+- it should GET all comparison stats [not running]
