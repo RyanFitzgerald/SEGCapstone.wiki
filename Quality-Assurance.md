@@ -18,6 +18,74 @@ To trigger the test suites, simply run `npm test` from the server and the client
 
 ## Client-side Tests [22 / 24 Tests Passing]
 
+Client-side tests ensure that all components are rendered correctly to the client and they are seeing what they should be seeing.
+
+### containers/App.test.js [1/1 Passing]
+- should render correctly [passing]
+
+### containers/Client.test.js [1/1 Passing]
+- should render correctly [passing]
+
+### containers/Project.test.js [1/1 Passing]
+- should render correctly [passing]
+
+### containers/Settings.test.js [1/1 Passing]
+- should render correctly [passing]
+
+### containers/Stats.test.js [1/1 Passing]
+- should render correctly [passing]
+
+### components/Header.test.js [1/1 Passing]
+- should render correctly [passing]
+
+### components/Home.test.js [1/1 Passing]
+- should render correctly [passing]
+
+### components/projects/Add.test.js [1/1 Passing]
+- should render correctly [passing]
+
+### components/projects/CostUpdate.test.js [1/1 Passing]
+- should render correctly [passing]
+
+### components/projects/Directory.test.js [1/1 Passing]
+- should render correctly [passing]
+
+### components/projects/Edit.test.js [1/1 Passing]
+- should render correctly [passing]
+
+### components/projects/File.test.js [1/1 Passing]
+- should render correctly [passing]
+
+### components/projects/Note.test.js [1/1 Passing]
+- should render correctly [passing]
+
+### components/projects/Photo.test.js [1/1 Passing]
+- should render correctly [passing]
+
+### components/projects/Product.test.js [1/1 Passing]
+- should render correctly [passing]
+
+### components/projects/Submenu.test.js [1/1 Passing]
+- should render correctly [passing]
+
+### components/clients/Add.test.js [1/1 Passing]
+- should render correctly [passing]
+
+### components/clients/Directory.test.js [1/1 Passing]
+- should render correctly [passing]
+
+### components/clients/Edit.test.js [1/1 Passing]
+- should render correctly [passing]
+
+### components/clients/Note.test.js [1/1 Passing]
+- should render correctly [passing]
+
+### components/clients/Submenu.test.js [1/1 Passing]
+- should render correctly [passing]
+
+### components/clients/View.test.js [1/1 Passing]
+- should render correctly [passing]
+
 ## Server-side Tests [49 / 52 Tests Passing]
 
 Server-side tests ensure that all routes, models, and controllers work as intended and that logic and data is handled correctly.
