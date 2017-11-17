@@ -20,6 +20,8 @@ To trigger the test suites, simply run `npm test` from the server and the client
 
 ## Server-side Tests [49 / 52 Tests Passing]
 
+Server-side tests ensure that all routes, models, and controllers work as intended and that logic and data is handled correctly.
+
 ### clientController.test.js [8/8 Passing]
 - it should GET all the clients [passing]
 - it should NOT GET all the clients with token missing [passing]
