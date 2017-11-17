@@ -88,7 +88,7 @@ Client-side tests ensure that all components are rendered correctly to the clien
 
 ## Server-side Tests [49 / 52 Tests Passing]
 
-Server-side tests ensure that all routes, models, and controllers work as intended and that logic and data is handled correctly.
+Server-side tests ensure that all routes, models, and controllers work as intended and that logic and data are handled correctly.
 
 ### clientController.test.js [8/8 Passing]
 - it should GET all the clients [passing]
