@@ -15,4 +15,4 @@
 * [Technical Documentation](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Technical-Documentation)
   * [Server-Side Documentation](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Server-Side-Documentation)
   * [Client-Side Documentation](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Client-Side-Documentation)
-  * Deployment Documentation
+  * [Deployment Documentation](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Deployment-Documentation)
