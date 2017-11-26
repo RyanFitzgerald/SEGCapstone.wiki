@@ -13,6 +13,6 @@
 * [System Design Interaction Examples](https://github.com/RyanFitzgerald/SEGCapstone/wiki/System-Design-Interaction-Examples)
 * [User Manual](https://github.com/RyanFitzgerald/SEGCapstone/wiki/User-Manual)
 * [Technical Documentation](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Technical-Documentation)
-  * Server-Side Documentation
-  * Client-Side Documentation
+  * [Server-Side Documentation](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Server-Side-Documentation)
+  * [Client-Side Documentation](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Client-Side-Documentation)
   * Deployment Documentation
