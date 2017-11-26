@@ -2,7 +2,7 @@
 * Development
   * [Environments](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Development-Environments)
   * [Processes](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Development-Processes)
-* Architecture
+* [Architecture](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Architecture)
   * [Database](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Database-Schema)
   * [General](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Project-Architecture)
 * [Project](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Project)
