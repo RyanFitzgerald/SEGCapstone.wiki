@@ -12,7 +12,7 @@
 * [Quality Assurance Report](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Quality-Assurance-Report)
 * [System Design Interaction Examples](https://github.com/RyanFitzgerald/SEGCapstone/wiki/System-Design-Interaction-Examples)
 * [User Manual](https://github.com/RyanFitzgerald/SEGCapstone/wiki/User-Manual)
-* Technical Documentation
+* [Technical Documentation](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Technical-Documentation)
   * Server-Side Documentation
   * Client-Side Documentation
   * Deployment Documentation
