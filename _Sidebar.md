@@ -5,7 +5,7 @@
 * Architecture
   * [Database](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Database-Schema)
   * [General](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Project-Architecture)
-* Project
+* [Project](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Project)
   * [Plan](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Project-Plan)
   * [Proposal](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Project-Proposal)
   * [Important Links](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Project-Links)
