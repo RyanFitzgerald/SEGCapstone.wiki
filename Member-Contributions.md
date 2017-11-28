@@ -4,7 +4,10 @@ Ryan's main role was deployment manager and general developer. He contributed to
 
 ### Key Contributions
 
-* 
+* Implemented projects and associated functionality
+* Implemented stats
+* Implemented JSON Web Tokens and locked down access to API
+* Implemented searching functionality for data
 
 ## Cody McCoshen
 
@@ -12,7 +15,10 @@ Cody's main role was quality assurance manager and general developer. He contrib
 
 ### Key Contributions
 
-* 
+* Implemented clients and associated functionality
+* Implemented user authentication on client / server side
+* Implemented sorting functionality for data
+* Implemented initial test suites
 
 ## David Ganim
 
@@ -20,4 +26,6 @@ David's main role was business analyst and general developer. He contributed to 
 
 ### Key Contributions
 
-* 
+* Implemented company settings
+* Implemented user settings
+* Prepared presentations
