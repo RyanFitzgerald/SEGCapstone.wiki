@@ -6,6 +6,8 @@ In terms of legal issues, there is 1 law that may be relevant to the use of the 
 
 ### Personal Information Protection and Electronic Documents Act (PIPEDA)
 
+PIPEDA is a Canadian government act that dictates how private sector companies may collect, use, or disclose personal information with regards to commercial activities. Organizations are not allowed to collect, use, or disclose any individuals' personal information without receiving their expressed consent. Our client, as part of contract's signed with individuals, receives consent for their data before entering it into the system. On our end, we safeguard the data by providing authentication mechanisms to ensure collected data can only be accessed by employees at the company with permission. This is achieved through providing secure JSON Web Tokens for the API and through implementing role-based security mechanisms on the client-side of the system.
+
 ## Standards
 
 In terms of standards, there was 1 primary standard of interest for our system:
