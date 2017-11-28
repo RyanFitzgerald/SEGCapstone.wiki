@@ -77,6 +77,24 @@ In addition to the above pages, you may also add the following to each project:
 
 ## Statistics
 
+There are 4 statistic-related pages on the system: Total Volume, Type Volume, Salesmen Volume, and Referral Volume. Access to these pages are limited based on your role.
+
+### Total Volume
+
+This page shows the total sales volume for all data on the system. You can filter it by start date, end date, and postal code.
+
+### Type Volume
+
+This page shows the total sales volume as a percentage for all data on the system based on their type, as well as number of projects based on type. You can filter it by start date, end date, and postal code. You can also select individual types and see the corresponding sales volume for it.
+
+### Salesmen Volume
+
+This page shows the total sales volume as a percentage for all data on the system based on the salesman, as well as number of projects based on salesman. You can filter it by start date, end date, and postal code. You can also select individual salesman and see the corresponding sales volume for them.
+
+### Referral Volume
+
+This page shows the total sales volume as a percentage for all data on the system based on their referral type, as well as number of projects based on referral type. You can filter it by start date, end date, and postal code. You can also select individual referral types and see the corresponding sales volume for it.
+
 ## Company Settings
 
 ## User Settings
