@@ -117,11 +117,34 @@ This page shows all the current possible referral types on the system and allows
 
 ## User Settings
 
+Individual users can update their settings (name, email, password) by clicking on the dropdown menu in the top right by their name and clicking on *Account Settings*.
+
 ## Example Scenarios
 
 ### Adding a new client
 
+**Prerequisites**
+* Role of level 2 or higher
+
+**Steps:**
+1. Login
+2. Navigate to Clients tab
+3. Click Add Client
+4. Fill in necessary information
+5. Click Add Client to submit (if any errors show, fix them and resubmit)
+
 ### Adding a new project
+
+**Prerequisites**
+* Role of level 2 or higher
+* The client for the project must already be created
+
+**Steps:**
+1. Login
+2. Navigate to Projects tab
+3. Click Add Project
+4. Fill in necessary information
+5. Click Add Project to submit (if any errors show, fix them and resubmit)
 
 ### Updating a client
 
