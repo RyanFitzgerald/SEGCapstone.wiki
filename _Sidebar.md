@@ -13,6 +13,7 @@
 * [User Manual](https://github.com/RyanFitzgerald/SEGCapstone/wiki/User-Manual)
 * [Reports](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Reports)
   * [Quality Assurance Report](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Quality-Assurance-Report)
+  * [Impact Assessment Report](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Impact-Assessment-Report)
 * [System Documentation](https://github.com/RyanFitzgerald/SEGCapstone/wiki/System-Documentation)
   * [Server-Side Documentation](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Server-Side-Documentation)
   * [Client-Side Documentation](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Client-Side-Documentation)
