@@ -1,8 +1,37 @@
 After successfully building a system, it is important to take into account any potential impacts the system may have. This page aims to assess potential impacts via a number of categories.
 
 ## Legal Issues
+
+In terms of legal issues, there are 2 laws that may be relevant to the use of the system:
+
+### Privacy Act
+### Personal Information Protection and Electronic Documents Act (PIPEDA)
+
 ## Standards
+
+In terms of standards, there was 1 primary standard of interest for our system:
+
+### Web Content Accessibility Guidelines
+
 ## Liability Issues
 ## Societal Issues
 ## User Community
 ## Financial Impact
+
+Through developing the system, we have come across 4 areas of potential financial impact. For each of the 4 categories, we have brought it to the client for prior approval. Below you can find the 4 categories, their purpose, and rough estimates of associated costs.
+
+### Host
+
+The host is what the system lives on. We currently use Heroku for hosting purposes and it has a monthly cost of roughly $7-$25 based on the needs of the client. We have recommended the $25/month tier as it provides more features and benefits, such as threshold alerts, easy scalability, and more.
+
+### Database-as-a-Service
+
+The system's database does not live on the host but on a third-party server for additional redundancy. We use MLab to host the system's MongoDB database and it has a cost of $15/GB of data per month.
+
+### Domain
+
+The system needs a specific domain in order to be visited by the customer. We use NameCheap to buy domains and it costs roughly $12/year or $1/month.
+
+### Additional Object Storage
+
+Since the system has the ability to store files and photos, additional object storage may be required as it won't fit on the host server once the storage capability increases. We use Amazon S3 for Object Storage and it costs roughly $0.023 per GB for the first 50TB of data.
