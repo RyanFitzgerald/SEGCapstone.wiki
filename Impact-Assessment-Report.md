@@ -2,9 +2,8 @@ After successfully building a system, it is important to take into account any p
 
 ## Legal Issues
 
-In terms of legal issues, there are 2 laws that may be relevant to the use of the system:
+In terms of legal issues, there is 1 law that may be relevant to the use of the system since the client is part of the private sector:
 
-### Privacy Act
 ### Personal Information Protection and Electronic Documents Act (PIPEDA)
 
 ## Standards
