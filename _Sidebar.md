@@ -17,3 +17,5 @@
   * [Server-Side Documentation](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Server-Side-Documentation)
   * [Client-Side Documentation](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Client-Side-Documentation)
   * [Deployment Documentation](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Deployment-Documentation)
+* [Project Summary](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Project-Summary)
+* [Member Contributions](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Member-Contributions)
