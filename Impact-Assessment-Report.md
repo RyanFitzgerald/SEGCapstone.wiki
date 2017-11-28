@@ -11,7 +11,9 @@ In terms of legal issues, there are 2 laws that may be relevant to the use of th
 
 In terms of standards, there was 1 primary standard of interest for our system:
 
-### Web Content Accessibility Guidelines
+### Web Content Accessibility Guidelines (WCAG)
+
+WCAG are a series of guidelines that dictate how a website should be created in order to be accessible to those with various disabilities. The relevant authority for this standard is the W3C or World Wide Web Consortium. In order to ensure conformance to these standards, we have followed principles outlines by them (i.e. ensuring all images have alt tags, pages can be navigated via tabs, etc.) and where possible, used tools to verify comformance (such as WebAIM for colour contrast checking).
 
 ## Liability Issues
 ## Societal Issues
