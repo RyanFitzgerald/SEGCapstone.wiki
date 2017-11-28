@@ -97,6 +97,24 @@ This page shows the total sales volume as a percentage for all data on the syste
 
 ## Company Settings
 
+There are 4 company settings-related pages on the system: Edit Types, User Directory, Add User, and Edit Referrals. Access to these pages are limited based on your role.
+
+### Edit Types
+
+This page shows all the current possible project types on the system and allows you to add or remove any as needed. Be aware, if a project only has a single type and you remove it, it will be blank and need to be updated.
+
+### User Directory
+
+This is the first page you land on when clicking the Settings tab in the header. It's contains a full list of all Users in the system and allows you to filter them based on their name, email, or role. You can also sort the results.
+
+### Add User
+
+This page allows you to add a new user to the system. You must enter the required information and a temporary password that they can later change themselves.
+
+### Edit Referrals
+
+This page shows all the current possible referral types on the system and allows you to add or remove any as needed. Be aware, if a client has a specific referral type and you remove it, it will be blank and need to be updated.
+
 ## User Settings
 
 ## Example Scenarios
