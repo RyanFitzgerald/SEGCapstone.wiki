@@ -21,6 +21,16 @@ The homepage shows a number of *Quick Actions* to help you navigate to common pa
 
 ## Clients
 
+There are 4 client-related pages on the system: Client Directory, Add A Client, Edit A Client, and View A Client. Access to these pages are limited based on your role.
+
+### Client Directory
+
+### Add A Client
+
+### Edit A Client
+
+### View A Client
+
 ## Projects
 
 ## Statistics
