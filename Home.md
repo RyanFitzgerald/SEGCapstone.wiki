@@ -4,42 +4,21 @@ Welcome to the SEGCapstone wiki! This wiki contains all necessary information pe
 
 # Wiki Content
 
-### [Project Proposal](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Project-Proposal)
+Below you will find landing pages or direct links to each of the major sections of this wiki along with brief explanations of their purpose.
 
-Contains the high level project proposal which includes such things as the project description, team members and their roles, objectives, and more.
+### [Development](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Development)
 
-### [Project Links](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Project-Links)
+This page is the landing page for everything relating to how we manage development, including development environments and our development processes. 
 
-Contains all the links that relate to this project for easy access. For example, it contains links to Trello, Slack, GitHub repos, servers, and more.
+### [Architecture](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Architecture)
 
-### [Development Processes](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Development-Processes)
+This page is the landing page for everything relating to the architecture of our system, including the database schema and general architecture overview / breakdown.
 
-Explains the development processes utilized throughout this project. These processes provide standards to improve the uniformity of the project.
+### [Project](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Project)
 
-### [Development Environments](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Development-Environments)
-
-Explains the development environments used throughout this project and how they are incorporated.
-
-### [Project Architecture](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Project-Architecture)
-
-Explains the general architecture for the system that was developed for this project.
+This page is the landing page for everything to administration documents for the course and the project, including the project plan, proposal, and important links.
 
 ### [System Design Interaction Examples](https://github.com/RyanFitzgerald/SEGCapstone/wiki/System-Design-Interaction-Examples)
 
-Shows example design interactions for major system components.
+This page contains a number of hand-picked system design interaction examples to better understand how data flows through the system.
 
-### [Project Plan](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Project-Plan)
-
-Explains each release / milestone and the features associated with them.
-
-### [Quality Assurance Report](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Quality-Assurance-Report)
-
-Showcases all tests needed for the system and their current state (pass / fail).
-
-### [Database Schema](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Database-Schema)
-
-Shows the most up-to-date version of the database schema.
-
-### [User Manual](https://github.com/RyanFitzgerald/SEGCapstone/wiki/User-Manual)
-
-Explains how the system works for the end user.
