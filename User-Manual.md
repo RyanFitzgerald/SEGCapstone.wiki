@@ -148,6 +148,45 @@ Individual users can update their settings (name, email, password) by clicking o
 
 ### Updating a client
 
+**Prerequisites**
+* Role of level 2 or higher
+
+**Steps:**
+1. Login
+2. Navigate to Clients tab
+3. Find a Client
+4. Click View Client
+5. Once on their page, click Edit Client
+6. Change necessary information
+7. Click Update Client (if any errors show, fix them and resubmit)
+
 ### Searching for a project
 
+**Prerequisites**
+* None
+
+**Steps:**
+1. Login
+2. Navigate to Projects tab
+3. Enter required information in the Filter Projects section (additional options under *Toggle Advanced Search*)
+4. As you add filters, see data and number of results update
+
+**Notes:**
+* You can reset the form at any point by clicking Reset Form
+* The map only shows results from filters, if applied
+* The CSV download only shows results from filters, if applied
+
 ### Adding a note to a project
+
+**Prerequisites**
+* Role of level 2 or higher
+
+**Steps:**
+1. Login
+2. Navigate to Projects tab
+3. Find a Project
+4. Click View Project
+5. Once on the page, click Add Note 
+6. Add necessary information
+7. Click Add Note (if any errors show, fix them and resubmit)
+8. See resulting note on Project page
