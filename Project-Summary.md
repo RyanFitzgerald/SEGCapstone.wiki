@@ -55,7 +55,11 @@ This period focused on implementing the final core features, applying rigorous q
 
 
 ## Achievements and Successes
-
+* Delivered a product that satisfied the client's needs
+* Developed a product with new technologies
+* Successfully managed the project while managing other courses and full-time jobs
+* Developed a product with only 3 members
+* Maintained positive group cooperation
 ## System Architecture and Deployment
 
 To see the system architecture, [click here](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Project-Architecture).
