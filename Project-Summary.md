@@ -15,6 +15,15 @@ This period focused primarily on overhauling the user-interface, refactoring the
 This period focused on implementing the final core features, applying rigorous quality assurance activities, and preparing for the hand-off of the project. User authentication was one of the final core features that was implemented during this trimester. This feature required the end-users of the system to have registered accounts in order to access the system. This is important because there sensitive data that the client must protect in order to address client confidentiality and competitor reconnaissance. Moreover, the client wanted certain users to have different access rights in the system. This led to the implementation of User Roles. There were 3 roles that were used in order to determine the user access rights: _Salesmen_, _Administration_, _Super Admin_. The last core feature was the statistics feature. This feature was designed to help the client see the current trends in projects, which can enable the client to predict future trends. The statistics feature can show the total sales volume based of projects, the total sales volume by project type, the total sales volume by each salesmen, and the total sales volume by referral method. In terms of quality assurance, this trimester led to the implementation of automated tests. Since new features were being added during this trimester the automated tests helped stabilize the rate of bugs being detected. Additionally, this trimester focused primarily on the following activities in terms of quality assurance: browser compatibility, usability, security, and non-conformance issues. Finally, this trimester also focused on priming the production environment for the first official release of the product. This was accompanied by technical documentation that was intended to help the client transition for the hand-off.
 
 ## Technical Challenges
+* Establishing a logical design of the MVC pattern with new technology
+* Designing an easy-to-navigate user-interface
+* Creating effective automated tests to detect bugs earlier
+* Applying the best standards to pass objects as properties in React
+* Learning the different querying methods from MongoDB
+* Learning how to relate MongoDB models
+* Writing compatible code across browsers (e.g. IE!!)
+* Understanding Express' use of middle-ware
+* Dealing with version control merge conflicts
 
 ## Lessons Learned
 
