@@ -16,6 +16,18 @@ To trigger the test suites, simply run `npm test` from the server and the client
 
 *Total Tests Not Running: 5* 
 
+## Last Test Results
+
+*Test plan last executed: November 13, 2017*
+
+*Total Tests Run: 71*
+
+*Total Tests Passed: 71*
+
+*Total Tests Failed: 0*
+
+*Total Tests Not Running: 5* 
+
 ## Client-side Tests [22 / 24 Tests Passing]
 
 Client-side tests ensure that all components are rendered correctly to the client and they are seeing what they should be seeing.
