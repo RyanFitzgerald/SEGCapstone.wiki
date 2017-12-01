@@ -16,4 +16,6 @@ Once you find the current running MLab database or create a new one following th
 
 ### Heroku Setup
 
+To work with Heroku, you need to first setup a Heroku instance. Once that's done, you must copy all the variables in `variables.env` to Heroku but switching out the necessary ones for production (i.e. `DATABASE` to the production database). To do this, navigate to the app, then to `Settings` and complete this under `Config Variables`. Once this is complete, you're ready to deploy!
+
 ## Deployment Procedure
