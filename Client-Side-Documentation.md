@@ -12,14 +12,14 @@ After this in complete, you can run any of the following commands from the `/cli
 * `npm test` - runs the jest client-side test suite and watches for changes
 * `npm run eject` - ejects from create-react-app (NOTE: this cannot be undone)
 
-## General Workflow
+## General Information
+
+## Workflow
 
 ## Components
 
 ## Containers
 
-## API
+## API Interaction
 
 ## Tests
-
-## Example
