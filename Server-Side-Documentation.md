@@ -6,13 +6,15 @@ After that is complete, open the `variables.env.example` file and insert all the
 
 After this in complete, you can run any of the following commands from the root:
 
-`npm start` - starts the node server (production command)
-`npm run watch` - concurrently runs nodemon and the client server
-`npm run data:add` - adds test data
-`npm run data:remove` - removes all data (WARNING: this removes data and cannot be undone)
-`npm test` - runs the mocha server-side test suite
+* `npm start` - starts the node server (production command)
+* `npm run watch` - concurrently runs nodemon and the client server
+* `npm run data:add` - adds test data
+* `npm run data:remove` - removes all data (WARNING: this removes data and cannot be undone)
+* `npm test` - runs the mocha server-side test suite
 
-## General Flow
+## General Workflow
+
+
 
 ## Controllers
 
