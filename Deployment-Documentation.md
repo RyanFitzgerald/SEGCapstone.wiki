@@ -1,6 +1,6 @@
 ## Overview
 
-The system currently is optimized to run on Heroku. Each environment has a seperate Heroku instance associated with it as well as a separate databse from MLab. 
+The system currently is optimized to run on Heroku. Each environment has a seperate Heroku instance associated with it as well as a separate database from MLab. 
 
 To see more information about deploying on Heroku, [click here](https://devcenter.heroku.com/articles/getting-started-with-nodejs).
 
