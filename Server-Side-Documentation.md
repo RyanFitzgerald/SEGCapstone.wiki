@@ -12,9 +12,9 @@ After this in complete, you can run any of the following commands from the root:
 * `npm run data:remove` - removes all data (WARNING: this removes data and cannot be undone)
 * `npm test` - runs the mocha server-side test suite
 
-## General Workflow
+## General Information
 
-
+## Workflow
 
 ## Controllers
 
@@ -25,5 +25,3 @@ After this in complete, you can run any of the following commands from the root:
 ## Routes
 
 ## Tests
-
-## Example
