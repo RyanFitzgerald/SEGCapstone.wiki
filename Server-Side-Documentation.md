@@ -49,9 +49,27 @@ The following addition functions exist for the controller:
 This contains the API logic for client related data. 
 
 The following API functions exist for the controller:
-* ``
-* ``
-* ``
+* `getClients(req, res, next)` - gets all clients based on query params
+* `getClient(req, res, next)` - gets a specific client based on an id
+* `addClient(req, res, next)` - adds a new client
+* `editClient(req, res, next)` - updates a client based on an id
+* `deleteClient(req, res, next)` - deletes a client based on an id
+
+### clientNoteController
+
+This contains the API logic for client note related data. 
+
+The following API functions exist for the controller:
+* `addNote(req, res, next)` - adds a new client note to a specific client
+* `deleteNote(req, res, next)` - deletes a client note based on an id
+
+### costUpdateController
+
+This contains the API logic for project cost update related data. 
+
+The following API functions exist for the controller:
+* `addUpdate(req, res, next)` - adds a new project cost update to a specific project
+* `deleteUpdate(req, res, next)` - deletes a project cost update based on an id
 
 ## Handlers
 
