@@ -93,6 +93,21 @@ This handler is responsible for validating tokens on the server-side. It first g
 
 ## Models
 
+The models define all the database table schemas for the system as well as any pre or post hooks that may be needed when data is either queried or inserted. The following models currently exist for the system:
+
+* Client - defines schema for clients
+* ClientNote - defines schema for client notes
+* CostUpdate - defines schema for cost updates on projects
+* File - defines schema for files added to projects
+* Photo - defines schema for photos added to projects
+* Product - defines schema for products added to projects
+* Project - defines schema for projects
+* ProjectNote - defines schema for project notes
+* Referral - defines schema for client referrals
+* Role - defines schema for user roles
+* Type - defines schema for project types
+* User - defines schema for users
+
 ## Routes
 
 All routes can be found in `/routes/index.js` which imports all controllers as well. When a request to the API is made, it looks through each of these routes and if a route matches, the associated function is run from the controller.
