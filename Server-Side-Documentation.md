@@ -91,6 +91,25 @@ The following API functions exist for the controller:
 * `addPhoto(req, res)` - adds the photo to the database
 * `deletePhoto(req, res)` - deletes a photo based on an id
 
+### productController
+
+This contains the API logic for project products.
+
+The following API functions exist for the controller:
+* `addProduct(req, res, next)` - adds a new product to a specific project
+* `deleteProduct(req, res, next)` - deletes a product based on an id
+
+### projectController
+
+This contains the API logic for projects.
+
+The following API functions exist for the controller:
+* `getProjects(req, res, next)` - gets all projects based on query params
+* `getProject(req, res, next)` - gets a specific project based on an id
+* `addProject(req, res, next)` - adds a new project
+* `editProject(req, res, next)` - updates a project based on an id
+* `deleteProject(req, res, next)` - deletes a project based on an id
+
 ## Handlers
 
 The handlers directory is where helper / handler functions are stored so they can easily be imported and used / re-used as needed.
