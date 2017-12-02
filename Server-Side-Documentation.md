@@ -87,7 +87,9 @@ This file contains handlers relating to erroneous behaviour, such as 404 pages. 
 
 This folder contains all handlers needed for the third party `passport` dependency, which handles authentication on the server-side. It attaches the `User` model and calls the passport functions `serializeUser` and `deserializeUser`.
 
-### validateHandlers
+### validateHandler
+
+This handler is responsible for validating tokens on the server-side. It first gets the token from the request and checks if it's valid and not expired, if so, it calls `next()`, otherwise it stops the request and throws an error.
 
 ## Models
 
