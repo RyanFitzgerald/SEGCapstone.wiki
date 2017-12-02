@@ -85,6 +85,41 @@ The handlers directory is where helper / handler functions are stored so they ca
 
 ## Routes
 
+All routes can be found in `/routes/index.js` which imports all controllers as well. When a request to the API is made, it looks through each of these routes and if a route matches, the associated function is run from the controller.
+
+An example route is as follows:
+
+```javascript
+router.get('/api/clients', catchErrors(clientController.getClients));
+```
+
+This looks for a `GET` request to `/api/clients`. If one is received, it will send the request (and associated data) to the `getClients` function in the `clientController` for processing.
+
 ## Tests
 
 Every controller has an associated test with it and they use mocha as the test runner and chai as the assertion library. These tests can be found in `/tests` and can be run by running `npm test` from the root of the directory. These tests create a mock database / server and test all the API endpoints ensuring that the correct data is sent back on both successful and unsuccessful requests.
+
+An example test is as follows:
+
+```javascript
+// Delete a project type
+describe('/DELETE/:id type', () => {
+  it('it should DELETE a type', (done) => {
+    const type = new Type({
+      name: 'cool project type',
+      access_token: token
+    });
+    type.save((err, type) => {
+      chai.request(server)
+      .delete(`/api/types/${type.id}?access_token=${token}`)
+      .end((err, res) => {
+        res.should.have.status(200);
+        res.body.should.be.a('object');
+        res.body.should.have.property('message').eql('Deleted Successfully!');
+        res.body.should.have.property('deleted').eql(true);
+        done();
+      });
+    });
+  });
+});
+```
