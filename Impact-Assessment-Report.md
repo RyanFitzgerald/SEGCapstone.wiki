@@ -22,6 +22,8 @@ Liability resulting from misuse or flaws in the system would primarily fall on t
 
 Integrity of data represents the accuracy of information within the system. The system will be used to contact clients, find addresses for project sites or client homes, figure out statistics which will lead to future business decisions (such as choosing where to allocate advertising budgets), and more. In general, the client will begin to rely on the system and it's accuracy for dealing with their clients and making future business decisions, therefore we need to ensure the integrity of data is maintained at all times. In order to maintain data integrity, we have imposed access control mechanisms that control which user can see which data as well as which user can edit, delete, or add data. This limits data manipulation to just those trusted by the client. Moreover, we have implemented JSON Web Tokens and various other authentication mechanisms to stop outside attackers.
 
+Confidentiality of data represents keeping all customer data secret and out of the public's eyes. This system will contain contact information from customers and as a result, needs to be confidential. In order to maintain data confidentiality, we have imposed authentication on both the client-side and the server-side, meaning you cannot access either unless you have the correct credentials.
+
 ## Societal Issues
 
 Since this system is very niche and serves a specific purpose within a single company, there are no larger, societal benefits or detriments; everything is strictly confined for access only by employees of the client's company.
