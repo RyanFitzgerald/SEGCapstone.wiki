@@ -36,14 +36,22 @@ Controllers are responsible for handling and manipulating data based on requests
 This contains the API logic for authentication related data. 
 
 The following API functions exist for the controller:
-* `login(req, res, next)`
-* `logout(req, res, next)`
-* `isLoggedIn(req, res, next)`
+* `login(req, res, next)` - attempts to login the provided user based on provided credentials
+* `logout(req, res, next)` - attempts to logout the provided user
+* `isLoggedIn(req, res, next)` - checks if a given user is logged in
 
 The following addition functions exist for the controller:
-* `getToken(user)`
-* `expiresIn(numDays)`
+* `getToken(user)` - generates a JSON web token for a user so they can communicate with API securely
+* `expiresIn(numDays)` - generates expiry date for the token
 
+### clientController
+
+This contains the API logic for client related data. 
+
+The following API functions exist for the controller:
+* ``
+* ``
+* ``
 
 ## Handlers
 
