@@ -123,3 +123,5 @@ describe('/DELETE/:id type', () => {
   });
 });
 ```
+
+The above code tests that types can be deleted properly. It first describes the test (i.e. names it) and then creates a test type and makes another request to delete it. Once the delete request is made, it waits for the response and verifies that the response contains everything it should. 
