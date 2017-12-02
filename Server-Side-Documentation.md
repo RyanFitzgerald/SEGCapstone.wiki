@@ -33,7 +33,7 @@ Controllers are responsible for handling and manipulating data based on requests
 
 ### authController
 
-This contains the API logic for authentication related data. 
+This contains the API logic for user authentication.
 
 The following API functions exist for the controller:
 * `login(req, res, next)` - attempts to login the provided user based on provided credentials
@@ -46,7 +46,7 @@ The following addition functions exist for the controller:
 
 ### clientController
 
-This contains the API logic for client related data. 
+This contains the API logic for clients.
 
 The following API functions exist for the controller:
 * `getClients(req, res, next)` - gets all clients based on query params
@@ -57,7 +57,7 @@ The following API functions exist for the controller:
 
 ### clientNoteController
 
-This contains the API logic for client note related data. 
+This contains the API logic for client notes.
 
 The following API functions exist for the controller:
 * `addNote(req, res, next)` - adds a new client note to a specific client
@@ -65,11 +65,31 @@ The following API functions exist for the controller:
 
 ### costUpdateController
 
-This contains the API logic for project cost update related data. 
+This contains the API logic for project cost updates.
 
 The following API functions exist for the controller:
 * `addUpdate(req, res, next)` - adds a new project cost update to a specific project
 * `deleteUpdate(req, res, next)` - deletes a project cost update based on an id
+
+### fileController
+
+This contains the API logic for project files.
+
+The following API functions exist for the controller:
+* `uploadFile` - initialization of multer, a third part dependency for file management
+* `write(req, res, next)` - writes a file from the request to memory
+* `addFile(req, res)` - adds the file to the database
+* `deleteFile(req, res)` - deletes a file based on an id
+
+### photoController
+
+This contains the API logic for project photos.
+
+The following API functions exist for the controller:
+* `uploadPhoto` - initialization of multer, a third part dependency for photo management
+* `resize(req, res, next)` - resizes and writes a photo from the request to memory
+* `addPhoto(req, res)` - adds the photo to the database
+* `deletePhoto(req, res)` - deletes a photo based on an id
 
 ## Handlers
 
