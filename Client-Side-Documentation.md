@@ -56,3 +56,29 @@ If you wish to edit styles, simply navigate to the `/client` directory and run `
 ## API Interaction
 
 ## Tests
+
+All components and containers have associated tests to ensure they are rendered correctly without error. Moreover, they also generate snapshots to help find potential UI bugs. All tests are written with `Jest` and `Enzyme`. These tests can be found in `/src/__tests__` and can be run by running `npm test` from the root of the `/client` directory. Moreover, if you need to mock functionality, that can be added to `/src/__mocks__`. Initial test setup can also be found in `/src/setupTests.js`.
+
+An example test is as follows:
+
+```javascript
+it('should render correctly', () => {   
+  // Create mock functions / spies
+  const setActiveSubtabMock = jest.fn();
+  const renderErrorMock = jest.fn();
+
+  // Shallow render it
+  const wrapper = shallow(
+    <Add setActiveSubtab={setActiveSubtabMock} renderError={renderErrorMock}/>
+  );
+
+  // Compare to old snapshot
+  expect(shallowToJson(wrapper)).toMatchSnapshot();
+
+  // Check set active subtab is called and with correct value
+  expect(setActiveSubtabMock).toHaveBeenCalledTimes(1);
+  expect(setActiveSubtabMock.mock.calls[0][0]).toBe(2);
+});
+```
+
+The above code tests that the client Add component is rendered correctly. It creates the necessary mock functions and then shallow renders the component using Enzyme. Next, it compares to the stored snapshot to ensure no unexpected UI changes are present. Finally, it checks to ensure that the proper functions (mocks) were called upon render.
