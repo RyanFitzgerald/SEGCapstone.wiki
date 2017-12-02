@@ -110,6 +110,60 @@ The following API functions exist for the controller:
 * `editProject(req, res, next)` - updates a project based on an id
 * `deleteProject(req, res, next)` - deletes a project based on an id
 
+### projectNoteController
+
+This contains the API logic for project notes.
+
+The following API functions exist for the controller:
+* `addNote(req, res, next)` - adds a new project note to a specific project
+* `deleteNote(req, res, next)` - deletes a project note based on an id
+
+### referralController
+
+This contains the API logic for referral types.
+
+The following API functions exist for the controller:
+* `getReferrals(req, res)` - returns all referrals
+* `addReferral(req, res)` - adds a new referral type
+* `deleteReferral(req, res)` - deletes a referral type based on an id
+
+### roleController
+
+This contains the API logic for user roles.
+
+The following API functions exist for the controller:
+* `getRoles(req, res)` - returns all roles
+
+### statsController
+
+This contains the API logic for all statistics.
+
+The following API functions exist for the controller:
+* `getTotal(req, res)` - returns all project sales volume based on query
+* `getTotalByType(req, res)` - returns all project sales volume by type based on query
+* `getTotalBySalesman(req, res)` - returns all project sales volume by salesman based on query
+* `getTotalByReferral(req, res)` - returns all project sales volume by referral type based on query
+
+### typeController
+
+This contains the API logic for project types.
+
+The following API functions exist for the controller:
+* `getTypes(req, res)` - returns all project types
+* `addType(req, res)` - adds a new project type
+* `deleteType(req, res)` - deletes a project type based on an id
+
+### userController
+
+This contains the API logic for users.
+
+The following API functions exist for the controller:
+* `getUsers(req, res)` - returns all users based on query
+* `getUser(req, res)` - returns a specific user based on an id
+* `addUser(req, res)` - adds a new user
+* `editUser(req, res)` - updates a specific user based on an id
+* `deleteUser(req, res)` - deletes a specific user based on an id
+
 ## Handlers
 
 The handlers directory is where helper / handler functions are stored so they can easily be imported and used / re-used as needed.
