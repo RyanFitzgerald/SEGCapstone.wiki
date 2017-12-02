@@ -73,8 +73,18 @@ The following API functions exist for the controller:
 
 ## Handlers
 
+The handlers directory is where helper / handler functions are stored so they can easily be imported and used as needed.
+
+### errorHandlers
+
+### passport
+
+### validateHandlers
+
 ## Models
 
 ## Routes
 
 ## Tests
+
+Every controller has an associated test with it and they use mocha as the test runner and chai as the assertion library. These tests can be found in `/tests` and can be run by running `npm test` from the root of the directory. These tests create a mock database / server and test all the API endpoints ensuring that the correct data is sent back on both successful and unsuccessful requests.
