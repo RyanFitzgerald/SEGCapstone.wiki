@@ -55,6 +55,44 @@ If you wish to edit styles, simply navigate to the `/client` directory and run `
 
 ## API Interaction
 
+Since the client-side is constantly making requests to the server-side API, we need a way to handle that efficiently and not need to repeat it over and over. In order to accomplish this, the `api.js` file is used in the `/src` directory. This file uses `axios` to make requests to the API and return the result to wherever it was called.
+
+An example function from the file is as follows:
+
+```javascript
+export const getClient = query => {
+  return axios
+    .get(`/api/clients/${query.id}?access_token=${query.access_token}`)
+    .then(resp => resp.data);
+};
+```
+
+This gets a specific client by calling the `/api/clients/:id` route and by passing in the authentication token. The result would then be returned and used as needed.
+
+An example on how this would be used in a component is as follows:
+
+```javascript
+import * as api from '../../api';
+
+// <-- Some code here -->
+
+getClient(id) {
+  const query = {
+    id,
+    access_token: JSON.parse(sessionStorage.getItem('user')).access_token
+  }
+
+  api.getClient(query).then(client => {
+    this.setState({ client }, () => {
+      // Set title
+      document.title = `${this.state.client.firstName} ${this.state.client.lastName} | Renovaction`;
+    })
+  });
+}
+```
+
+The above code is a function created in a component that calls the client-side API handler function `getClient` and stores the returned result in the components state in which it can then be displayed to the user.
+
 ## Tests
 
 All components and containers have associated tests to ensure they are rendered correctly without error. Moreover, they also generate snapshots to help find potential UI bugs. All tests are written with `Jest` and `Enzyme`. These tests can be found in `/src/__tests__` and can be run by running `npm test` from the root of the `/client` directory. Moreover, if you need to mock functionality, that can be added to `/src/__mocks__`. Initial test setup can also be found in `/src/setupTests.js`.
