@@ -43,6 +43,12 @@ All new functionality should have associated tests where possible (see below).
 
 ## Public Assets
 
+The `/public` folder contains all static files that aren't manipulated in the React environment. This includes static assets (CSS, images, etc.), uploads, the main `index.html` file that React mounts to, and more.
+
+### Editing Styles
+
+If you wish to edit styles, simply navigate to the `/client` directory and run `gulp watch` (need `gulp` installed globally via `npm i -g gulp`). Next, make changes to files within `/scss` and it will be properly compiled to CSS which is already included in the app.
+
 ## Components
 
 ## Containers
