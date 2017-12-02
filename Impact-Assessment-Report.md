@@ -17,6 +17,11 @@ In terms of standards, there was 1 primary standard of interest for our system:
 WCAG are a series of guidelines that dictate how a website should be created in order to be accessible to those with various disabilities. The relevant authority for this standard is the W3C or World Wide Web Consortium. In order to ensure conformance to these standards, we have followed principles outlines by them (i.e. ensuring all images have alt tags, pages can be navigated via tabs, etc.) and where possible, used tools to verify comformance (such as WebAIM for colour contrast checking).
 
 ## Liability Issues
+
+Liability resulting from misuse or flaws in the system would primarily fall on the client. There are 2 potential sources of liability: integrity of data and confidentiality of data.
+
+Integrity of data represents the accuracy of information within the system. The system will be used to contact clients, find addresses for project sites or client homes, figure out statistics which will lead to future business decisions (such as choosing where to allocate advertising budgets), and more. In general, the client will begin to rely on the system and it's accuracy for dealing with their clients and making future business decisions, therefore we need to ensure the integrity of data is maintained at all times. In order to maintain data integrity, we have imposed access control mechanisms that control which user can see which data as well as which user can edit, delete, or add data. This limits data manipulation to just those trusted by the client. Moreover, we have implemented JSON Web Tokens and various other authentication mechanisms to stop outside attackers.
+
 ## Societal Issues
 
 Since this system is very niche and serves a specific purpose within a single company, there are no larger, societal benefits or detriments; everything is strictly confined for access only by employees of the client's company.
