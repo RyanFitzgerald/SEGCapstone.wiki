@@ -14,9 +14,36 @@ After this in complete, you can run any of the following commands from the root:
 
 ## General Information
 
+The server-side (API) runs on `node` with `express` and is responsible for all manipulating and handling of data and returning said data to the client-side when requests are made for it. The server-side is a collection of controllers and models, which are described below. It also has a test suite that can be run.
+
 ## Workflow
 
+The general workflow for the server-side is the following:
+
+1. Client-side makes request to API endpoint
+2. Server-side checks against routes
+3. If a route doesn't matter, serve 404
+4. If a route matches the request, call the controller functionality tied to it
+5. Get all necessary data based on request and route hit
+6. Return data back to the requester (client-side)
+
 ## Controllers
+
+Controllers are responsible for handling and manipulating data based on requests made. The routes dictates which controller and which controller function will be used to handle the data. They make calls to the database and get data back that is then sent as a response to the original request.
+
+### authController
+
+This contains the API logic for authentication related data. 
+
+The following API functions exist for the controller:
+* `login(req, res, next)`
+* `logout(req, res, next)`
+* `isLoggedIn(req, res, next)`
+
+The following addition functions exist for the controller:
+* `getToken(user)`
+* `expiresIn(numDays)`
+
 
 ## Handlers
 
