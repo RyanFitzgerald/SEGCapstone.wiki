@@ -73,11 +73,19 @@ The following API functions exist for the controller:
 
 ## Handlers
 
-The handlers directory is where helper / handler functions are stored so they can easily be imported and used as needed.
+The handlers directory is where helper / handler functions are stored so they can easily be imported and used / re-used as needed.
 
 ### errorHandlers
 
+This file contains handlers relating to erroneous behaviour, such as 404 pages. The following functions are available:
+* `catchErrors(fn)` - catches errors relating to async/await and passes it along to middleware
+* `notFound(req, res, next)` - handles routes that aren't found
+* `developmentErrors(err, req, res, next)` - show error messages when in development mode
+* `productionErrors(err, req, res, next)` - shows error messages (less) when in production mode
+
 ### passport
+
+This folder contains all handlers needed for the third party `passport` dependency, which handles authentication on the server-side. It attaches the `User` model and calls the passport functions `serializeUser` and `deserializeUser`.
 
 ### validateHandlers
 
