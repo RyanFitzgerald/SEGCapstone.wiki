@@ -25,3 +25,5 @@ To see an in-depth guide on deploying Node apps to Heroku, visit the link provid
 To deploy, first login to the Heroku CLI locally using the Heroku credentials (Download the CLI [here](https://devcenter.heroku.com/articles/heroku-command-line)) and the command `heroku login`.
 
 Next, from the Git repo containing the system, run `git add .` to add any changes. Followed by `git commit -am "some message"`. Finally, run `git push heroku master`. This command will push everything from your current repo to the remote Git repo on Heroku. If you are not deploying master, you will need to specify the branch you are pushing from. Heroku deploys from the master branch, so you will need to run the following `npm push heroku <mylocalbranch>:master`. This pushes the local branch you want to the master branch of Heroku.
+
+After all this has been completed, you should see a message showing it being deployed. You can navigate back to Heroku to see the logs of this as well.
