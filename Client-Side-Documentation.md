@@ -39,6 +39,8 @@ To add new features, this general process is followed:
   * Ensure all high-level information is based from the parent container, where possible
   * Follow React best practices
 
+All new functionality should have associated tests where possible (see below).
+
 ## Public Assets
 
 ## Components
