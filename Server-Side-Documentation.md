@@ -27,6 +27,21 @@ The general workflow for the server-side is the following:
 5. Get all necessary data based on request and route hit
 6. Return data back to the requester (client-side)
 
+## Adding Functionality
+
+To add new features, this general process is followed:
+
+* Check if the needed model exists
+  * If so, skip to next step
+  * If not, create the new model
+* Check if the needed controller exists
+  * If so, skip to next step
+  * If not, create the new controller (Controllers should correspond to models)
+* Add the new API functionality to the required controller
+* Check if the necessary route exists
+  * If so, add the new functionality as additional middleware on the route
+  * If not, create a new route corresponding to the new controller (NOTE: you must import the new controller if not already imported)
+
 ## Controllers
 
 Controllers are responsible for handling and manipulating data based on requests made. The routes dictates which controller and which controller function will be used to handle the data. They make calls to the database and get data back that is then sent as a response to the original request.
