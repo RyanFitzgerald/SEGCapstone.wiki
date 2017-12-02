@@ -19,6 +19,9 @@ WCAG are a series of guidelines that dictate how a website should be created in 
 ## Liability Issues
 ## Societal Issues
 ## User Community
+
+The User Community of this system are employees at the company. Where possible, everyday work that was originally on paper will be moved onto the system, thus speeding up their work processes as automation was added where it could be. As a result, work could be halted should the system be down for an extended period of time. In order to safeguard the interests of the users, we have added redundancy and backups where possible. The database and the application itself are stored on separate cloud instances so if the application cloud instance were to crash, for example, the database would still be functioning and a new cloud instance could quickly be spun up for the application and reconnected with the database. On the other hand, should the database crash or become corrupted, daily backups are taken to ensure minimal amounts of data are lost.
+
 ## Financial Impact
 
 Through developing the system, we have come across 4 areas of potential financial impact. For each of the 4 categories, we have brought it to the client for prior approval. Below you can find the 4 categories, their purpose, and rough estimates of associated costs.
