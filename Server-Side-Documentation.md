@@ -42,6 +42,8 @@ To add new features, this general process is followed:
   * If so, add the new functionality as additional middleware on the route
   * If not, create a new route corresponding to the new controller (NOTE: you must import the new controller if not already imported)
 
+All new functionality should have associated tests where possible (see below).
+
 ## Controllers
 
 Controllers are responsible for handling and manipulating data based on requests made. The routes dictates which controller and which controller function will be used to handle the data. They make calls to the database and get data back that is then sent as a response to the original request.
