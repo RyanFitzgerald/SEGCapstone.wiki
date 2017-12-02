@@ -14,7 +14,30 @@ After this in complete, you can run any of the following commands from the `/cli
 
 ## General Information
 
+The client-side runs on `React`, specifically, it was created using the `create-react-app` in order to remove time consuming configuration. The client-side is a collection of React components that make calls to the server-side API and display the results to the user. Since the client-side runs on React, it is also a single-page application, meaning the page isn't reloaded unless absolutely necessary, instead, new components are rendered.
+
 ## Workflow
+
+The general workflow of the client-side is as follows:
+
+1. Container calls the server-side API
+2. Result gets sent to necessary components as well as any functions / states needed
+3. Component handles information and displays it to the user
+4. Where appropriate, component uses props to make calls back to the container, which in turn may make calls to the API (i.e. for adding a new client, project, etc.)
+
+## Adding New Features
+
+To add new features, this general process is followed:
+
+* Check if an appropriate container exists
+  * If so, skip to next step
+  * If not, create the new container (if required)
+* Check if the required API function call exists in `api.js`
+  * If so, skip to next step
+  * If not, use axios to create a new API function
+* Create new component for the feature
+  * Ensure all high-level information is based from the parent container, if possible
+  * Follow React best practices
 
 ## Components
 
