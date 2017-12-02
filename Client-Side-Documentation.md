@@ -25,18 +25,18 @@ The general workflow of the client-side is as follows:
 3. Component handles information and displays it to the user
 4. Where appropriate, component uses props to make calls back to the container, which in turn may make calls to the API (i.e. for adding a new client, project, etc.)
 
-## Adding New Features
+## Adding Functionality
 
 To add new features, this general process is followed:
 
-* Check if an appropriate container exists
+* Check if an appropriate parent container exists (i.e. if it's a new client component, the Client container exists)
   * If so, skip to next step
   * If not, create the new container (if required)
-* Check if the required API function call exists in `api.js`
+* Check if the required API function call exists in `api.js` (i.e. if you need to get all clients, the API function already exists)
   * If so, skip to next step
-  * If not, use axios to create a new API function
-* Create new component for the feature
-  * Ensure all high-level information is based from the parent container, if possible
+  * If not, use axios to create a new API function in the same file
+* Create the new component(s) for the feature
+  * Ensure all high-level information is based from the parent container, where possible
   * Follow React best practices
 
 ## Components
