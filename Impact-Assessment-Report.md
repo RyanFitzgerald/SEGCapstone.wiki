@@ -18,6 +18,9 @@ WCAG are a series of guidelines that dictate how a website should be created in 
 
 ## Liability Issues
 ## Societal Issues
+
+Since this system is very niche and serves a specific purpose within a single company, there are no larger, societal benefits or detriments; everything is strictly confined for access only by employees of the client's company.
+
 ## User Community
 
 The User Community of this system are employees at the company. Where possible, everyday work that was originally on paper will be moved onto the system, thus speeding up their work processes as automation was added where it could be. As a result, work could be halted should the system be down for an extended period of time. In order to safeguard the interests of the users, we have added redundancy and backups where possible. The database and the application itself are stored on separate cloud instances so if the application cloud instance were to crash, for example, the database would still be functioning and a new cloud instance could quickly be spun up for the application and reconnected with the database. On the other hand, should the database crash or become corrupted, daily backups are taken to ensure minimal amounts of data are lost.
