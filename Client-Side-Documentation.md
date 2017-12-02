@@ -83,10 +83,7 @@ getClient(id) {
   }
 
   api.getClient(query).then(client => {
-    this.setState({ client }, () => {
-      // Set title
-      document.title = `${this.state.client.firstName} ${this.state.client.lastName} | Renovaction`;
-    })
+    this.setState({ client });
   });
 }
 ```
