@@ -1,7 +1,7 @@
 # Overview
 
 ## Application Structure
-![Overview](https://i.imgur.com/TJuLRgr.jpg)
+![Overview](https://i.imgur.com/OJlqbel.jpg)
 
 The application is structured such that there are 2 main components: the client and the server. The client handles all interactions with the server API and when deployed, it is built and served statically to the user. The server handles all backend logic and api calls made to it.
 
