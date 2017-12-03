@@ -114,7 +114,7 @@ This container wraps all settings related components. It contains the following 
 
 This container wraps all stats related components. It contains the following custom functions:
 
-*
+* `setActiveSubtab(tab)` - sets the active subtab on the Submenu component
 
 ## Components
 
