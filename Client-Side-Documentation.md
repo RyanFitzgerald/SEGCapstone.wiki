@@ -101,7 +101,14 @@ This container wraps all project related components. It contains the following c
 
 This container wraps all settings related components. It contains the following custom functions:
 
-*
+* `setActiveSubtab(tab)` - sets the active subtab on the Submenu component
+* `getRoles()` - API call to get all user roles
+* `getUsers(query)` - API call to get users based on a query
+* `addToUsers(user)` - add user to user state object
+* `removeFromUsers(id)` - remove user from user state object
+* `updateUsers(user)` - update user in user state object
+* `sortByKey(array, key)` - sorts an array based on a key
+* `renderError(formError)` - spits out an error message to user
 
 ### Stats
 
