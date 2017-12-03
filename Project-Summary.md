@@ -35,13 +35,21 @@ Various technical challenges came up throughout the process of developing the sy
 * Establishing a logical design of the MVC pattern with new technology
   * Solution: a client directory that handles the V (view) and a server directory that handles the MC (model / controllers)
 * Designing an easy-to-navigate user-interface
+  * Solution: work with the client and record results. Ended up having all menus horizontally across the top of the page
 * Creating effective automated tests to detect bugs earlier
+  * Solution: use Chai/Mocha to test server-side functionality (i.e. models, controllers) and Jest/Enzyme to test client-side functionality (i.e. views - React components)
 * Applying the best standards to pass objects as properties in React
+  * Solution: see what the official documentation suggests as well as industry leaders use the technology (i.e. AirBnB)
 * Learning the different querying methods from MongoDB
+  * Solution: read the official documentation and experiment locally
 * Learning how to relate MongoDB models
+  * Solution: read the official documentation and experiment locally
 * Writing compatible code across browsers (e.g. IE!!)
+  * Solution: use polyfills where possible to create backwards compatibility
 * Understanding Express' use of middle-ware
+  * Solution: lots of trial and error as well as inspecting code from popular open-source projects
 * Dealing with version control merge conflicts
+  * Solution: trial and error as well as reading official Git documentation
 
 ## Lessons Learned
 
