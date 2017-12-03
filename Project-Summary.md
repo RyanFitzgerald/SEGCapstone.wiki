@@ -1,9 +1,19 @@
 ## Project Objectives
-This project was intended to help RenovAction, a full-service, Ottawa based, renovation company. RenovAction wanted a program that will replace their paper records. These paper records include their renovation projects, clients and salesmen. Moreover, RenovAction wanted to be able to use past projects to predict the trajectory of future projects.
+
+This project was intended to help RenovAction, a full-service, Ottawa based renovation company, speed up their processes and reduce time spent on paperwork. In other words, RenovAction wanted a system that would allow them replace their paper records with digital. These paper records include their renovation projects, clients, and salesmen data. Moreover, RenovAction wanted to be able to use past projects to predict the trajectory of future projects. Finally, they also wanted any employee to be able to access the system from anywhere they had internet connection for various purposes, such as finding a project location, showing previous projects to potential new clients, and quickly looking up data on anything.
 
 ## Project Requirements
 
+The project had a number of requirements, however some of the most critical ones were:
+
+* The system must be secure since customer data will be stored in it
+* The system must be accessible online by anyone with credentials and an internet connection
+* The system must be accessible on desktop and mobile (phones and tablets)
+* The system must automate processes where possible (i.e. perform calculations, statistics, etc.)
+* The system must restrict viewing of data based on user role
+
 ## Evolution of the Project
+
 The project was worked on for roughly 12 months. During this period the context in which the project was built varied given the trimester. The project evolution can be elaborated in reference to each trimester.
 ### Trimester 1 (January - April 2017)
 This period focused primarily on gathering and validating requirements with the client. Moreover, our team focused on establishing the technologies that would be used that would best meet the client's needs. This period was also responsible for the initial design of the model, view and controller components of the system. By the end of the trimester, the system was able to add, edit, view, and delete project and clients. Furthermore, the system was able to filter the list of projects and clients. The system by the end of the trimester was able to meet the most critical requirements for the client, which left him satisfied with the progress of the project.
