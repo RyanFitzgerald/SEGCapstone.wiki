@@ -236,6 +236,20 @@ The folder contains the bulk of the React.js code including all tests, component
 
       This component contains the Project View page for the application and does not have any APIs to be accessed by other components or containers. It makes all necessary calls to the server API through means of the `api.js` file described above.
 
+* **Settings Components**
+
+   * **Referrals.js**
+
+      This component contains the Edit Referral Types page for the application and does not have any APIs to be accessed by other components or containers. It makes all necessary calls to the server API through means of the `api.js` file described above.
+
+   * **Submenu.js**
+
+      This component contains the submenu for settings-related components in the application and does not have any APIs to be accessed by other components or containers. It makes all necessary calls to the server API through means of the `api.js` file described above.
+
+   * **Types.js**
+
+      This component contains the Edit Project Types page for the application and does not have any APIs to be accessed by other components or containers. It makes all necessary calls to the server API through means of the `api.js` file described above.
+
 ## Server
 
 The server portion of the application contains all "model" and "controller" related code; that is, it mainly handles backend logic and interacts with the MongoDB database. It uses Node.js as well as Express.js primarily.
