@@ -39,11 +39,11 @@ The public simply contains all public / static assets used by the view. This inc
 
 ### Src
 
-The folder contains the bulk of the React.js code including all components and containers that are used throughout the application.
+The folder contains the bulk of the React.js code including all tests, components, and containers that are used throughout the application.
 
 * **api.js**
 
-   This file contains all functions that are called throughout the React view that interface with the server API. The only dependency for this file is `axios` which makes the actual requests to the server API endpoints.
+   This file contains all functions that are called throughout the React view that interface with the server API. The only dependency for this file is `axios` which makes the actual requests to the server API endpoints. All requests must have a valid JSON Web Token attached.
 
    The functions available through this file are:
    * getClients(query, page) - Returns a client JSON list based on an optional query and page number
@@ -61,8 +61,17 @@ The folder contains the bulk of the React.js code including all components and c
    * addProduct(product) - Adds a new product based on provided product object (that includes project ID)
    * addUpdate(update) - Adds a new update based on provided update object (that includes project ID)
    * addPhoto(photo) - Adds a new photo based on provided photo object (that includes project ID)
+   * deletePhoto(id) - Deletes a photo based on it's ID
    * addFile(file) - Adds a new file based on provided file object (that includes project ID)
+   * deleteFile(id) - Deletes a file based on it's ID
    * getTypes() - Returns a JSON list of all types
+   * addType(type) - Adds a new project type
+   * deleteType(type) - Deletes a project type based on it's ID
+   * getRefferals() -
+   * 
+   * 
+   * 
+   *   
 
 * **index.js**
 
