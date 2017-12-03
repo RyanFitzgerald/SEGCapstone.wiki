@@ -67,11 +67,22 @@ The folder contains the bulk of the React.js code including all tests, component
    * getTypes() - Returns a JSON list of all types
    * addType(type) - Adds a new project type
    * deleteType(type) - Deletes a project type based on it's ID
-   * getRefferals() -
-   * 
-   * 
-   * 
-   *   
+   * getRefferals() - Returns a JSON list of all referral types
+   * addReferral(referral) - Adds a new referral type
+   * deleteReferral(referral) - Deletes a referral based on it's ID
+   * isLoggedIn() - Checks if a given user is logged in
+   * login(user) - Logs a user in (attempts to)
+   * logout() - Logs a user out
+   * getUser(query) - Gets a specific user
+   * getUsers(query) - Returns all users based on a query
+   * addUser(user) - Adds a new user
+   * updateUser(user) - Updates an existing user
+   * deleteUser(query) - Deletes a user based on it's ID
+   * getRoles(query) - Returns a JSON list of all user roles
+   * getTotalVolume(query) - Gets total sales volume based on query
+   * getTotalVolumeByType(query) - Gets total sales volume by project type based on query
+   * getTotalVolumeBySalesmen(query) - Gets total sales volume by salesmen based on query
+   * getTotalVolumeByReferral(query) - Gets total sales volume by referral type based on query
 
 * **index.js**
 
