@@ -71,11 +71,13 @@ Various technical challenges came up throughout the process of developing the sy
 * Ability to coordinate and share tasks with team members with varying competencies
 * Learned how to use new technologies (note: “new” meaning that our team had no previous experience with the main technologies in question). The main technologies were:
   * Node.js
- * Express
- * React
- * MongoDB
- * Mocha
- * Jest
+  * Express
+  * React
+  * MongoDB
+  * Mocha
+  * Chai
+  * Jest
+  * Enzyme
 * Ability to manage a project while managing other non-related important tasks/projects (e.g. other university courses, or a full-time job)
 * Experienced the interaction between real customers, and the various risks that ensue when developing a product for a real customer
 
