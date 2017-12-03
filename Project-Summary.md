@@ -56,12 +56,14 @@ Various technical challenges came up throughout the process of developing the sy
 ## Lessons Learned
 
 ### What worked?
+
 * Taking the time to properly learn and understand the technologies used in the project helped the team communicate better with one another, develop features faster, and optimize the system’s design
-* Communicating daily between team members (i.e. in-person, or messaging) was very effective in advancing the project forward and for assessing the project status
+* Communicating daily between team members (i.e. in-person or messaging) was very effective in advancing the project forward and for assessing the project status
 * Using documented coding standards and linters helped improve the readability/maintainability/homogeneity of the code
 * Creating high-level design documentation helped reaffirm our design decisions and conceptualize the system
+* Showing iterations to the client and working with them as much as possible helped avoid wasting time on rewrites and massive changes
 
-### What didn’t work or needed improvement?
+### What didn’t work and what lessons were learned?
 
 * Should have better utilize our issue tracker (i.e. Trello) in order to better track the status of bugs (e.g. backlog, in-progress, complete)
 * Creating test plans/scenarios for the client could have provided quicker client feedback, instead of only letting the client test current builds during weekly meetings.
@@ -81,15 +83,28 @@ Various technical challenges came up throughout the process of developing the sy
   * Jest
   * Enzyme
 * Ability to manage a project while managing other non-related important tasks/projects (e.g. other university courses, or a full-time job)
-* Experienced the interaction between real customers, and the various risks that ensue when developing a product for a real customer
-
+* Experienced the interaction between real customers and the various risks that ensue when developing a product for a real customer (i.e. changing requirements)
+* Increased our knowledge of the entire development process (start to finish) from architecture design to coding to testing and even to deployment / devops.
 
 ## Achievements and Successes
+
+### Technical
+
+The technical achievements and successes we had were:
+
+* Built a full-scale system using new technologies in which we weren't well versed in at first
+* Developed architecture that is capable of scaling as the system grows
+* Implemented thorough test suites covering much of the client and server-side functionality
+* Successfully managed the project and all related technical challenges while managing other courses and full-time jobs
+
+### Customer and Users
+
+The achievements and successes we had relating to the customer and system users were:
+
 * Delivered a product that satisfied the client's needs
-* Developed a product with new technologies
-* Successfully managed the project while managing other courses and full-time jobs
-* Developed a product with only 3 members
-* Maintained positive group cooperation
+* Delivered a product that will drastically cut down on administrative tasks for the client
+* Delivered a product that is easy to use for the user's of the system after repeated iteration
+
 ## System Architecture and Deployment
 
 To see the system architecture, [click here](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Project-Architecture).
@@ -99,3 +114,11 @@ To see how the system is / was deployed, [click here](https://github.com/RyanFit
 Screenshots of the live site can be seen throughout the [user manual](https://github.com/RyanFitzgerald/SEGCapstone/wiki/User-Manual).
 
 ## Future Recommendations
+
+Although we were able to accomplish the majority of what we set out to do, there are a couple of recommendations for evolving the system in the future:
+
+* Improve Statistics - Currently, the system has basic sales volume related stats, however over time, the stats gathered could be vastly increased as all the data for the projects and clients is neatly in the database
+* Add More Customization - Currently, much of the system is customizable, however certain aspects are hard-coded, such as project status types. Ideally, what's left hard-coded should be made customizable where appropriate.
+* Increase Test Coverage - Currently, we have test coverage for a lot of the functionality on both the front-end and back-end, however there are many other forms of testing that could be added as well as even more coverage (i.e. edge cases where possible), as you can never have too much testing.
+* Increase and Update Security - Currently, both the client-side and the server-side are locked down and can only be accessed via an authenticated party, however it's critical that security remains updated over time as it's easy for security measures put in place today to become obsolete a year from now.
+* Move File / Photo Storage To Object Storage - Currently, all storage of files and photos is done on the host VPS, but as more and more files / photos are added over time, lots of space will be taken up. In the future, this should be moved to a separate object storage VPS, such as Amazon S3 or Digital Ocean Object Storage.
