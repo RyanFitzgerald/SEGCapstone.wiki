@@ -124,25 +124,44 @@ The available project components are:
 
 The available setting components are:
 
-*
+* Referrals - rendered when editing referral types
+* Submenu - rendered as the submenu above the main header when viewing any setting component
+* Types - rendered when editing project types
 
 ### Stats Components
 
 The available stats components are:
 
-*
+* Filter - renders the filter used on each stat page
+* Referral - rendered when viewing sales volume by referral type
+* Salesmen - rendered when viewing sales volume by salesman
+* Submenu - rendered as the submenu above the main header when viewing any setting component
+* Total - rendered when viewing total sales volume
+* Type - rendered when viewing sales volume by project type
 
 ### User Components
 
 The available user components are:
 
-*
+* Add - rendered when adding a new user
+* Directory -  rendered when viewing the user directory
+* Edit - rendered when editing a user
+* View - rendered when viewing a user
 
 ### General Components
 
 The available general components are:
 
-*
+* ChartsWrapper - wrapping component for Chart.js
+* ClickOutside - component used to determine if an element was clicked outside
+* Header - the main system header
+* Home - the home page component
+* Loading - the loading component
+* LoginForm - the login form component
+* Map - wrapper component for Google Maps
+* NoMatch - the 404 page component
+* PikadayWrapper - wrapping component for Pikaday
+* TagSelectorWrapper - wrapping component for TagSelector
 
 ## API Interaction
 
