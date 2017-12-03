@@ -4,6 +4,10 @@ This page showcases all tests we have associated with our system. The testing is
 
 To trigger the test suites, simply run `npm test` from the server and the client directories and each respective test suite will be automatically run. Moreover, as commits are made and pushed to GitHub, TravisCI runs all the test suite as well and an email is sent should any tests fail.
 
+## Total Bug Count
+
+Over the course of the entire project, X bugs were logged. Of those logged bugs, X still remain.
+
 ## Previous Results Summary
 
 *Test plan last executed: November 13, 2017*
@@ -20,7 +24,7 @@ To trigger the test suites, simply run `npm test` from the server and the client
 
 **Server-side Tests [49 / 52 Tests Passing]**
 
-## Latest Results
+## Current Results
 
 *Test plan last executed: November 13, 2017*
 
@@ -31,6 +35,10 @@ To trigger the test suites, simply run `npm test` from the server and the client
 *Total Tests Failed: 0*
 
 *Total Tests Not Running: 5* 
+
+## QA Over Time
+
+[insert chart from presentation showing bugs over time]
 
 ## Client-side Tests [22 / 24 Tests Passing]
 
