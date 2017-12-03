@@ -96,4 +96,6 @@ To see the system architecture, [click here](https://github.com/RyanFitzgerald/S
 
 To see how the system is / was deployed, [click here](https://github.com/RyanFitzgerald/SEGCapstone/wiki/Deployment-Documentation).
 
+Screenshots of the live site can be seen throughout the [user manual](https://github.com/RyanFitzgerald/SEGCapstone/wiki/User-Manual).
+
 ## Future Recommendations
