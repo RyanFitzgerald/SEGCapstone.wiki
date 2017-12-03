@@ -15,7 +15,7 @@ The server is based on Node.js and Express.js and handles all backend logic (spe
 
 ## Client Diagram
 
-![Client Diagram]https://i.imgur.com/nw2baLb.jpg)
+![Client Diagram](https://i.imgur.com/nw2baLb.jpg)
 
 The client is based on React.js and runs it's own server when in development, however in production, a static build is created (`npm run build`) and is served to the server in that way.
 
