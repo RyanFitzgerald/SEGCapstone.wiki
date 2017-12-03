@@ -15,17 +15,25 @@ The project had a number of requirements, however some of the most critical ones
 ## Evolution of the Project
 
 The project was worked on for roughly 12 months. During this period the context in which the project was built varied given the trimester. The project evolution can be elaborated in reference to each trimester.
+
 ### Trimester 1 (January - April 2017)
+
 This period focused primarily on gathering and validating requirements with the client. Moreover, our team focused on establishing the technologies that would be used that would best meet the client's needs. This period was also responsible for the initial design of the model, view and controller components of the system. By the end of the trimester, the system was able to add, edit, view, and delete project and clients. Furthermore, the system was able to filter the list of projects and clients. The system by the end of the trimester was able to meet the most critical requirements for the client, which left him satisfied with the progress of the project.
 
 ### Trimester 2 (May - August 2017)
+
 This period focused primarily on overhauling the user-interface, refactoring the source code, optimizing the design of the MVC pattern, improving the system's deployment method. After testing the system thoroughly during the month of May, the client found the user-interface to be confusing and difficult to navigate. This led to the second revision of the user-interface, which met the needs of the client. Moreover, this trimester led to the automated deployments to the staging and production environment, which vastly improved the team's ability to receive earlier client feedback. Furthermore, the project underwent design optimizations and code refactoring, after the team further studied the technologies that were used in the system. This cleanup process immensely helped the maintainability of the system and primed the system for future features that would be implemented in the 3rd trimester.
 
 ### Trimester 3 (September - December 2017)
+
 This period focused on implementing the final core features, applying rigorous quality assurance activities, and preparing for the hand-off of the project. User authentication was one of the final core features that was implemented during this trimester. This feature required the end-users of the system to have registered accounts in order to access the system. This is important because there sensitive data that the client must protect in order to address client confidentiality and competitor reconnaissance. Moreover, the client wanted certain users to have different access rights in the system. This led to the implementation of User Roles. There were 3 roles that were used in order to determine the user access rights: _Salesmen_, _Administration_, _Super Admin_. The last core feature was the statistics feature. This feature was designed to help the client see the current trends in projects, which can enable the client to predict future trends. The statistics feature can show the total sales volume based of projects, the total sales volume by project type, the total sales volume by each salesmen, and the total sales volume by referral method. In terms of quality assurance, this trimester led to the implementation of automated tests. Since new features were being added during this trimester the automated tests helped stabilize the rate of bugs being detected. Additionally, this trimester focused primarily on the following activities in terms of quality assurance: browser compatibility, usability, security, and non-conformance issues. Finally, this trimester also focused on priming the production environment for the first official release of the product. This was accompanied by technical documentation that was intended to help the client transition for the hand-off.
 
 ## Technical Challenges
+
+Various technical challenges came up throughout the process of developing the system, including:
+
 * Establishing a logical design of the MVC pattern with new technology
+  * Solution: a client directory that handles the V (view) and a server directory that handles the MC (model / controllers)
 * Designing an easy-to-navigate user-interface
 * Creating effective automated tests to detect bugs earlier
 * Applying the best standards to pass objects as properties in React
