@@ -57,7 +57,10 @@ Containers are React components that wrap a bunch of subcomponents and handle ro
 
 This container is the component that wraps the entire React app and is what gets mounted to `index.html`. It contains the following custom functions:
 
-*
+* `setActiveTab(tab)` - sets the active tab on the Header component
+* ``
+* ``
+* ``
 
 ### Account
 
