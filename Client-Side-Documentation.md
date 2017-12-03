@@ -14,7 +14,7 @@ After this in complete, you can run any of the following commands from the `/cli
 
 ## General Information
 
-The client-side runs on `React`, specifically, it was created using the `create-react-app` in order to remove time consuming configuration. The client-side is a collection of React components that make calls to the server-side API and display the results to the user. Since the client-side runs on React, it is also a single-page application, meaning the page isn't reloaded unless absolutely necessary, instead, new components are rendered.
+The client-side runs on `React`, specifically, it was created using the `create-react-app` in order to remove time consuming configuration. Moreover, `React Router` is used to easily handle routing between components. The client-side is a collection of React components that make calls to the server-side API and display the results to the user. Since the client-side runs on React, it is also a single-page application, meaning the page isn't reloaded unless absolutely necessary, instead, new components are rendered.
 
 ## Workflow
 
@@ -49,9 +49,100 @@ The `/public` folder contains all static files that aren't manipulated in the Re
 
 If you wish to edit styles, simply navigate to the `/client` directory and run `gulp watch` (need `gulp` installed globally via `npm i -g gulp`). Next, make changes to files within `/scss` and it will be properly compiled to CSS which is already included in the app.
 
+## Containers
+
+Containers are React components that wrap a bunch of subcomponents and handle routing for all of those subcomponents. There are 6 primary containers:
+
+### App
+
+This container is the component that wraps the entire React app and is what gets mounted to `index.html`. It contains the following custom functions:
+
+*
+
+### Account
+
+This container wraps all user account related components. It contains the following custom functions:
+
+*
+
+### Client
+
+This container wraps all client related components. It contains the following custom functions:
+
+*
+
+### Project
+
+This container wraps all project related components. It contains the following custom functions:
+
+*
+
+### Settings
+
+This container wraps all settings related components. It contains the following custom functions:
+
+*
+
+### Stats
+
+This container wraps all stats related components. It contains the following custom functions:
+
+*
+
 ## Components
 
-## Containers
+Components are React components that are inside a container and handle user functionality or display data. There are 6 main types of components: client, project, setting, stats, user, and general.
+
+### Client Components
+
+The available client components are:
+
+* Add - rendered when adding a new client
+* Directory - rendered when viewing the client directory
+* Edit - rendered when editing a client
+* Note - rendered when adding a note to a client
+* Submenu - rendered as the submenu above the main header when viewing any client component
+* View - rendered when viewing a client
+
+### Project Components
+
+The available project components are:
+
+* Add - rendered when adding a new project
+* CostUpdate - rendered when adding a cost update to a project
+* Directory - rendered when viewing the project directory
+* Edit - rendered when editing a project
+* File - rendered when adding a file to a project
+* Gallery - rendered when a photo gallery is needed
+* Note - rendered when adding a note to a project
+* Photo - rendered when adding a photo to a project
+* Product - rendered when adding a product to a project
+* Submenu - rendered as the submenu above the main header when viewing any project component
+* View - rendered when viewing a project 
+
+### Setting Components
+
+The available setting components are:
+
+*
+
+### Stats Components
+
+The available stats components are:
+
+*
+
+### User Components
+
+The available user components are:
+
+*
+
+### General Components
+
+The available general components are:
+
+*
 
 ## API Interaction
 
