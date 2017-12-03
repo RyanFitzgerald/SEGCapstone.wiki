@@ -148,6 +148,18 @@ The folder contains the bulk of the React.js code including all tests, component
 
    This component contains the TagSelector module wrapper for the application and does not have any APIs to be accessed by other components or containers.
 
+* **ChartsWrapper.js**
+
+   This component contains the Chart.js module wrapper for the application and does not have any APIs to be accessed by other components or containers.
+
+* **ClickOutside.js**
+
+   This component is wrapped around any element where you want to see if a click it outside of it (i.e. to close a menu when clicked outside of it).
+
+* **LoginForm.js**
+
+   This component contains the login form that is used when a user first attempts to login to the system. It makes the required API call with the user credentials to see if they are valid.
+
 * **Client Components**
 
    * **Add.js**
