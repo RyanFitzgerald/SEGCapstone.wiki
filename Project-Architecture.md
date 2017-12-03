@@ -9,7 +9,7 @@ In general, once the client completes an action, it makes the necessary call to 
 
 ## Server Diagram
 
-![Server Diagram](https://i.imgur.com/ivNqplQ.jpg)
+![Server Diagram](https://i.imgur.com/cVMe5QQ.jpg)
 
 The server is based on Node.js and Express.js and handles all backend logic (specifically Model and Controller logic). When in production, this interacts with and serves the Client static build.
 
