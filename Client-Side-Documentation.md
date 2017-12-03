@@ -58,9 +58,10 @@ Containers are React components that wrap a bunch of subcomponents and handle ro
 This container is the component that wraps the entire React app and is what gets mounted to `index.html`. It contains the following custom functions:
 
 * `setActiveTab(tab)` - sets the active tab on the Header component
-* ``
-* ``
-* ``
+* `addNotification(message, type` - adds a toast notification visible to the user
+* `isLoggedIn()` - API call to see if user is logged in
+* `loggedIn(user)` - adds the user to local storage and sets isLoggedIn state to true
+* `logout()` - logs the user out
 
 ### Account
 
