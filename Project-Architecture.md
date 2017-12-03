@@ -337,6 +337,14 @@ This folder contains all the model logic used throughout the backend and by the 
 
    This contains the schema for Project Notes.
 
+* **Referral.js**
+
+  This contains the schema for Referral types.
+
+* **Role.js**
+
+  This contains the schema for user roles.
+
 * **Type.js**
 
    This contains the schema for Project Types.
