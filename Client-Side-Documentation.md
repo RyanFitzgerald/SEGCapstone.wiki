@@ -67,19 +67,35 @@ This container is the component that wraps the entire React app and is what gets
 
 This container wraps all user account related components. It contains the following custom functions:
 
-*
+* `handleSubmit(e)` - handles submission for user account updates
+* `updateUser(user)` - API call to update a user account
 
 ### Client
 
 This container wraps all client related components. It contains the following custom functions:
 
-*
+* `setActiveSubtab(tab)` - sets the active subtab on the Submenu component
+* `getClients(query)` - API call to get clients based on a query
+* `getUsers(query)` - API call to get users based on a query
+* `getRefferals()` - API call to get referral types
+* `addToClients(client)` - add client to client state object
+* `removeFromClients(id)` - remove client from client state object
+* `updateClients(client)` - update client from client state object
+* `sortByKey(array, key)` - sorts an array based on a key
+* `renderError(formError)` - spits out an error message to user
 
 ### Project
 
 This container wraps all project related components. It contains the following custom functions:
 
-*
+* `setActiveSubtab(tab)` - sets the active subtab on the Submenu component
+* `getTypes()` - API call to get all project types
+* `getClients(query)` - API call to get clients based on a query
+* `getProjects(query)` - API call to get projects based on a query
+* `removeFromProjects(id)` - remove project from project state object
+* `sortByKey(array, key)` - sorts an array based on a key
+* `renderError(formError)` - spits out an error message to user
+* `contentLoaded()` - checks if all necessary content is loaded
 
 ### Settings
 
