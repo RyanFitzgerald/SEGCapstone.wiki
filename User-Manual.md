@@ -129,17 +129,25 @@ There are 4 company settings-related pages on the system: Edit Types, User Direc
 
 This page shows all the current possible project types on the system and allows you to add or remove any as needed. Be aware, if a project only has a single type and you remove it, it will be blank and need to be updated.
 
+![Edit Types](https://i.imgur.com/45xEcZA.jpg)
+
 ### User Directory
 
 This is the first page you land on when clicking the Settings tab in the header. It's contains a full list of all Users in the system and allows you to filter them based on their name, email, or role. You can also sort the results.
+
+![User Directory](https://i.imgur.com/27rRMiC.jpg)
 
 ### Add User
 
 This page allows you to add a new user to the system. You must enter the required information and a temporary password that they can later change themselves.
 
+![Add User](https://i.imgur.com/v3aAoRy.jpg)
+
 ### Edit Referrals
 
 This page shows all the current possible referral types on the system and allows you to add or remove any as needed. Be aware, if a client has a specific referral type and you remove it, it will be blank and need to be updated.
+
+![Edit Refferals](https://i.imgur.com/OCEb1Sx.jpg)
 
 ## User Settings
 
