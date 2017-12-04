@@ -63,17 +63,25 @@ There are 4 project-related pages on the system: Project Directory, Add A Projec
 
 This is the first page you land on when clicking the Project tab in the header. It's contains a full list of all Projects in the system and allows you to filter them based on their file number, street, city, postal code, status, and type. You can also sort the results or export them to a CSV. Moreover, there is a map towards the bottom of the page that maps out all records in the current listing.
 
+![Project Directory](https://i.imgur.com/i2F1Lw2.jpg)
+
 ### Add A Project
 
 This page is where you add a project to the system. In order to add a project, the corresponding client must be created first. To add a project, simply enter all the required information the form prompts you for. This is accessed via the *Add Project* tab in the subheader or via the *Quick Action* on the home page.
+
+![Add Project](https://i.imgur.com/gkruFtB.jpg)
 
 ### Edit A Project
 
 This page is similar to the add a project page, however you simply edit information for an existing project. To access this page, visit a project and click *Edit Project*.
 
+![Edit Project](https://i.imgur.com/ZMWt7QA.jpg)
+
 ### View A Project
 
 This page shows all information about a project and any additional information that has been added to their file (i.e. notes, photos, etc.). This page also provides a link to the corresponding client for easy navigation.
+
+![View Project](https://i.imgur.com/1HENFaH.jpg)
 
 ### Additional
 
