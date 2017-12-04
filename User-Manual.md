@@ -153,6 +153,8 @@ This page shows all the current possible referral types on the system and allows
 
 Individual users can update their settings (name, email, password) by clicking on the dropdown menu in the top right by their name and clicking on *Account Settings*.
 
+![User Settings](https://i.imgur.com/0VpTYU4.jpg)
+
 ## Example Scenarios
 
 ### Adding a new client
