@@ -101,17 +101,25 @@ There are 4 statistic-related pages on the system: Total Volume, Type Volume, Sa
 
 This page shows the total sales volume for all data on the system. You can filter it by start date, end date, and postal code.
 
+![Stats Total](https://i.imgur.com/LWnnubY.jpg)
+
 ### Type Volume
 
 This page shows the total sales volume as a percentage for all data on the system based on their type, as well as number of projects based on type. You can filter it by start date, end date, and postal code. You can also select individual types and see the corresponding sales volume for it.
+
+![Stats Total by Type](https://i.imgur.com/ZiNWJ88.jpg)
 
 ### Salesmen Volume
 
 This page shows the total sales volume as a percentage for all data on the system based on the salesman, as well as number of projects based on salesman. You can filter it by start date, end date, and postal code. You can also select individual salesman and see the corresponding sales volume for them.
 
+![Stats Total by Salesmen](https://i.imgur.com/N3mWO1C.jpg)
+
 ### Referral Volume
 
 This page shows the total sales volume as a percentage for all data on the system based on their referral type, as well as number of projects based on referral type. You can filter it by start date, end date, and postal code. You can also select individual referral types and see the corresponding sales volume for it.
+
+![Stats Total by Referral](https://i.imgur.com/3dtHIdR.jpg)
 
 ## Company Settings
 
