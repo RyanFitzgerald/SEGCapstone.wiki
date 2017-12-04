@@ -19,6 +19,8 @@ The homepage shows a number of *Quick Actions* to help you navigate to common pa
 * View Users (level 2+)
 * Add Users (level 3+)
 
+![Homepage](https://i.imgur.com/URdHRet.jpg)
+
 ## Clients
 
 There are 4 client-related pages on the system: Client Directory, Add A Client, Edit A Client, and View A Client. Access to these pages are limited based on your role.
@@ -27,17 +29,25 @@ There are 4 client-related pages on the system: Client Directory, Add A Client, 
 
 This is the first page you land on when clicking the Client tab in the header. It's contains a full list of all Clients in the system and allows you to filter them based on their name, street, postal code, city, or which salesman acquired them. You can also sort the results or export them to a CSV. Moreover, there is a map towards the bottom of the page that maps out all records in the current listing.
 
+![Client Directory](https://i.imgur.com/Z2KLllA.jpg)
+
 ### Add A Client
 
 This page is where you add a client to the system. A project must have a client and a client may have multiple projects. To add a client, simply enter all the required information the form prompts you for. This is accessed via the *Add Client* tab in the subheader or via the *Quick Action* on the home page.
+
+![Add Client](https://i.imgur.com/esbZJy5.jpg)
 
 ### Edit A Client
 
 This page is similar to the add a client page, however you simply edit information for an existing client. To access this page, visit a client and click *Edit Client*.
 
+![Edit Client](https://i.imgur.com/8JvvWKr.jpg)
+
 ### View A Client
 
 This page shows all information about a client and any additional information that has been added to their file (i.e. notes). This page also shows all associated projects of theirs for quick navigation.
+
+![View Client](https://i.imgur.com/LGzCzJn.jpg)
 
 ### Additional
 
