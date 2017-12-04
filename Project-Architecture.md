@@ -250,6 +250,32 @@ The folder contains the bulk of the React.js code including all tests, component
 
       This component contains the Edit Project Types page for the application and does not have any APIs to be accessed by other components or containers. It makes all necessary calls to the server API through means of the `api.js` file described above.
 
+* **Stats Components**
+
+   * **Filter.js**
+
+      This component contains the Stats Filter Form for the application and does not have any APIs to be accessed by other components or containers. 
+
+   * **Referral.js**
+
+      This component contains the Stats for Total Sales by Referral page for the application and does not have any APIs to be accessed by other components or containers. It makes all necessary calls to the server API through means of the `api.js` file described above.
+
+   * **Salesmen.js**
+
+      This component contains the Stats for Total Sales by Salesmen page for the application and does not have any APIs to be accessed by other components or containers. It makes all necessary calls to the server API through means of the `api.js` file described above.
+
+   * **Submenu.js**
+
+      This component contains the submenu for stats-related components in the application and does not have any APIs to be accessed by other components or containers. It makes all necessary calls to the server API through means of the `api.js` file described above.
+
+   * **Total.js**
+
+      This component contains the Stats for Total Sales page for the application and does not have any APIs to be accessed by other components or containers. It makes all necessary calls to the server API through means of the `api.js` file described above.
+
+   * **Total.js**
+
+      This component contains the Stats for Total Sales by Project Type page for the application and does not have any APIs to be accessed by other components or containers. It makes all necessary calls to the server API through means of the `api.js` file described above.
+
 * **Users Components**
 
    * **Add.js**
@@ -275,6 +301,14 @@ The server portion of the application contains all "model" and "controller" rela
 ### Controllers
 
 This folder contains all controller logic that interact with the associated models.
+
+* **authController.js**
+
+   This file contains the controller logic for interacting with Passport authentication. It exposes the following functions to the Express router:
+
+  * login(req, res, next) - Attempts to login a user
+  * logout(req, res) - Attempts to logout a user
+  * isLoggedIn(req, res) - Checks if a given user is logged in
 
 * **clientController.js**
 
@@ -336,6 +370,29 @@ This folder contains all controller logic that interact with the associated mode
 
    * addNote(req, res) - Adds a project note based on request parameters
 
+* **referralController.js**
+
+   This file contains the controller logic for interacting with the Referral model. It exposes the following function to the Express router:
+
+   * getReferrals(req, res) - Gets all referral types
+   * addReferral(req, res) - Adds a new referral type
+   * deleteReferral(req, res) - Deletes a referral based on an ID
+
+* **roleController.js**
+
+   This file contains the controller logic for interacting with the Role model. It exposes the following function to the Express router:
+
+   * getRoles(req, res) - Gets all user roles
+
+* **statsController.js**
+
+   This file contains the controller logic for pulling relevant statistics. It exposes the following function to the Express router:
+
+   * getTotal(req, res) - Gets all project information for total sales volume based on a query
+   * getTotalByType(req, res) - Gets all project information for total sales volume by project type based on a query
+   * getTotalBySalesman(req, res) - Gets all project information for total sales volume by salesmen based on a query
+   * getTotalByReferral(req, res) - Gets all project information for total sales volume by referral type based on a query
+
 * **typeController.js**
 
    This file contains the controller logic for interacting with the Type model. It exposes the following function to the Express router:
@@ -346,7 +403,11 @@ This folder contains all controller logic that interact with the associated mode
 
    This file contains the controller logic for interacting with the User model. It exposes the following function to the Express router:
 
+   * getUsers(req, res) - Returns all users based on request parameters
    * getUser(req, res) - Returns the user information based on request parameters
+   * addUser(req, res) - Adds a new user
+   * editUser(req, res) - Updates an existing user
+   * deleteUser(req, res) - Deletes a user based on it's ID
 
 ### Data
 
@@ -364,6 +425,14 @@ This folder contains all handler logic used throughout the backend (server) port
    * notFound(req, res, next) - This catches any route that is not found and serves a 404 before passing it along
    * developmentErrors(err, req, res, next) - If in development, this will show more descriptive errors
    * productionErrors(err, req, res, next) - If in production, this will reduce what is shown as errors occur
+
+* **passport.js**
+
+  This file is responsible for setting up everything relating the authentication dependency, Passport. No functions are available.
+
+* **validateHandler.js**
+
+  This file is responsible for validating all requests made to the server and ensuring that they not only have a JSON web token but that it's valid and hasn't expired.
 
 ### Models
 
