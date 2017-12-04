@@ -143,6 +143,12 @@ This page allows you to add a new user to the system. You must enter the require
 
 ![Add User](https://i.imgur.com/v3aAoRy.jpg)
 
+### View User
+
+This page allows you to view a user in the system. It contains information on when they were added, their name, email, and their role (in the system).
+
+![View User](https://i.imgur.com/RvOvOIv.jpg)
+
 ### Edit Referrals
 
 This page shows all the current possible referral types on the system and allows you to add or remove any as needed. Be aware, if a client has a specific referral type and you remove it, it will be blank and need to be updated.
