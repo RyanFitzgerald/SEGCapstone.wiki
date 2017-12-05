@@ -58,7 +58,7 @@ The following API functions exist for the controller:
 * `isLoggedIn(req, res, next)` - checks if a given user is logged in
 
 The following additional functions exist for the controller:
-* `getToken(user)` - generates a JSON web token for a user so they can communicate with API securely
+* `getToken(user)` - generates a JSON web token for a user so they can communicate with the API securely
 * `expiresIn(numDays)` - generates expiry date for the token
 
 ### clientController
