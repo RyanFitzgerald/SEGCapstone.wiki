@@ -4,7 +4,7 @@ Before working on the server-side, you must complete the setup. To do this, firs
 
 After that is complete, open the `variables.env.example` file and insert all the required values and rename it to `variables.env`. This file is responsible for all sensitive and unversioned information; it should never be added to version control with values in it.
 
-After this in complete, you can run any of the following commands from the root:
+After this is complete, you can run any of the following commands from the root:
 
 * `npm start` - starts the node server (production command)
 * `npm run watch` - concurrently runs nodemon and the client server
