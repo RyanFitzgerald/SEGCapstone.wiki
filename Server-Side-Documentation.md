@@ -93,7 +93,7 @@ The following API functions exist for the controller:
 This contains the API logic for project files.
 
 The following API functions exist for the controller:
-* `uploadFile` - initialization of multer, a third part dependency for file management
+* `uploadFile` - initialization of multer, a third-party dependency for file management
 * `write(req, res, next)` - writes a file from the request to memory
 * `addFile(req, res)` - adds the file to the database
 * `deleteFile(req, res)` - deletes a file based on an id
@@ -103,7 +103,7 @@ The following API functions exist for the controller:
 This contains the API logic for project photos.
 
 The following API functions exist for the controller:
-* `uploadPhoto` - initialization of multer, a third part dependency for photo management
+* `uploadPhoto` - initialization of multer, a third-party dependency for photo management
 * `resize(req, res, next)` - resizes and writes a photo from the request to memory
 * `addPhoto(req, res)` - adds the photo to the database
 * `deletePhoto(req, res)` - deletes a photo based on an id
@@ -190,12 +190,12 @@ The handlers directory is where helper / handler functions are stored so they ca
 This file contains handlers relating to erroneous behaviour, such as 404 pages. The following functions are available:
 * `catchErrors(fn)` - catches errors relating to async/await and passes it along to middleware
 * `notFound(req, res, next)` - handles routes that aren't found
-* `developmentErrors(err, req, res, next)` - show error messages when in development mode
-* `productionErrors(err, req, res, next)` - shows error messages (less) when in production mode
+* `developmentErrors(err, req, res, next)` - shows detailed error messages when in development mode
+* `productionErrors(err, req, res, next)` - shows less detailed error messages when in production mode
 
 ### passport
 
-This folder contains all handlers needed for the third party `passport` dependency, which handles authentication on the server-side. It attaches the `User` model and calls the passport functions `serializeUser` and `deserializeUser`.
+This folder contains all handlers needed for the third-party `passport` dependency, which handles authentication on the server-side. It attaches the `User` model and calls the passport functions `serializeUser` and `deserializeUser`.
 
 ### validateHandler
 
@@ -228,7 +228,7 @@ An example route is as follows:
 router.get('/api/clients', catchErrors(clientController.getClients));
 ```
 
-This looks for a `GET` request to `/api/clients`. If one is received, it will send the request (and associated data) to the `getClients` function in the `clientController` for processing.
+This looks for a `GET` request to `/api/clients`. If one is received, it will relay the request (and associated data) to the `getClients` function in the `clientController` for processing.
 
 ## Tests
 
