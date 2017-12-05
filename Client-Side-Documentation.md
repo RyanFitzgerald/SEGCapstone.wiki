@@ -1,6 +1,6 @@
 ## Getting Started
 
-Before working on the server-side, you must complete the setup. To do this, first run `npm install` from the `/client` folder root. This will install all client-side dependencies. 
+Before working on the client-side, you must complete the setup. To do this, first run `npm install` from the `/client` folder root. This will install all client-side dependencies. 
 
 After that is complete, open the `config.sample.js` file and insert all the required values and rename it to `config.js`. This file is responsible for all sensitive and unversioned information on the client side; it should never be added to version control with values in it.
 
@@ -14,14 +14,14 @@ After this in complete, you can run any of the following commands from the `/cli
 
 ## General Information
 
-The client-side runs on `React`, specifically, it was created using the `create-react-app` in order to remove time consuming configuration. Moreover, `React Router` is used to easily handle routing between components. The client-side is a collection of React components that make calls to the server-side API and display the results to the user. Since the client-side runs on React, it is also a single-page application, meaning the page isn't reloaded unless absolutely necessary, instead, new components are rendered.
+The client-side runs on `React`, specifically, it was created using the `create-react-app` in order to remove time consuming configurations. Moreover, `React Router` is used to easily handle routing between components. The client-side is a collection of React components that make calls to the server-side API and display the results to the user. Since the client-side runs on React, it is also a single-page application, meaning the page isn't reloaded unless absolutely necessary, instead, new components are rendered.
 
 ## Workflow
 
 The general workflow of the client-side is as follows:
 
 1. Container calls the server-side API
-2. Result gets sent to necessary components as well as any functions / states needed
+2. Result gets sent to the necessary components as well as any necessary functions / states
 3. Component handles information and displays it to the user
 4. Where appropriate, component uses props to make calls back to the container, which in turn may make calls to the API (i.e. for adding a new client, project, etc.)
 
@@ -58,8 +58,8 @@ Containers are React components that wrap a bunch of subcomponents and handle ro
 This container is the component that wraps the entire React app and is what gets mounted to `index.html`. It contains the following custom functions:
 
 * `setActiveTab(tab)` - sets the active tab on the Header component
-* `addNotification(message, type` - adds a toast notification visible to the user
-* `isLoggedIn()` - API call to see if user is logged in
+* `addNotification(message, type)` - adds a toast notification visible to the user
+* `isLoggedIn()` - API call to see if the user is logged in
 * `loggedIn(user)` - adds the user to local storage and sets isLoggedIn state to true
 * `logout()` - logs the user out
 
@@ -77,7 +77,7 @@ This container wraps all client related components. It contains the following cu
 * `setActiveSubtab(tab)` - sets the active subtab on the Submenu component
 * `getClients(query)` - API call to get clients based on a query
 * `getUsers(query)` - API call to get users based on a query
-* `getRefferals()` - API call to get referral types
+* `getReferrals()` - API call to get referral types
 * `addToClients(client)` - add client to client state object
 * `removeFromClients(id)` - remove client from client state object
 * `updateClients(client)` - update client from client state object
@@ -204,7 +204,7 @@ export const getClient = query => {
 };
 ```
 
-This gets a specific client by calling the `/api/clients/:id` route and by passing in the authentication token. The result would then be returned and used as needed.
+This gets a specific client by calling the `/api/clients/:id` route and by passing in the authentication token. If the token is valid, the result would then be returned and used as needed.
 
 An example on how this would be used in a component is as follows:
 
@@ -229,7 +229,7 @@ The above code is a function created in a component that calls the client-side A
 
 ## Tests
 
-All components and containers have associated tests to ensure they are rendered correctly without error. Moreover, they also generate snapshots to help find potential UI bugs. All tests are written with `Jest` and `Enzyme`. These tests can be found in `/src/__tests__` and can be run by running `npm test` from the root of the `/client` directory. Moreover, if you need to mock functionality, that can be added to `/src/__mocks__`. Initial test setup can also be found in `/src/setupTests.js`.
+All components and containers have associated tests to ensure they are rendered correctly without error. Moreover, they also generate snapshots to help find potential UI bugs. All tests are written with `Jest` and `Enzyme`. These tests can be found in `/src/__tests__` and can be run by running `npm test` from the root of the `/client` directory. Moreover, new mocked functionality can be added to `/src/__mocks__`. Initial test setup can also be found in `/src/setupTests.js`.
 
 An example test is as follows:
 
@@ -253,4 +253,4 @@ it('should render correctly', () => {
 });
 ```
 
-The above code tests that the client Add component is rendered correctly. It creates the necessary mock functions and then shallow renders the component using Enzyme. Next, it compares to the stored snapshot to ensure no unexpected UI changes are present. Finally, it checks to ensure that the proper functions (mocks) were called upon render.
+The above code tests whether the client Add component is rendered correctly. It creates the necessary mock functions and then shallow renders the component using Enzyme. Next, it compares the result to the stored snapshot to ensure no unexpected UI changes are present. Finally, it checks to ensure that the proper functions (mocks) were called upon render.
