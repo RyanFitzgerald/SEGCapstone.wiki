@@ -26,7 +26,7 @@ David's main role was business analyst and general developer. He contributed to 
 
 ### Key Contributions
 
-* Implemented company settings
-* Implemented user settings
+* User testing
+* business analysis
 * Prepared presentations
 * Documentation
