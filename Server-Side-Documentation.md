@@ -22,7 +22,7 @@ The general workflow for the server-side is the following:
 
 1. Client-side makes request to API endpoint
 2. Server-side checks against routes
-3. If a route doesn't matter, serve 404
+3. If a route doesn't match, serve 404
 4. If a route matches the request, call the controller functionality tied to it
 5. Get all necessary data based on request and route hit
 6. Return data back to the requester (client-side)
