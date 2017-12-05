@@ -57,7 +57,7 @@ The following API functions exist for the controller:
 * `logout(req, res, next)` - attempts to logout the provided user
 * `isLoggedIn(req, res, next)` - checks if a given user is logged in
 
-The following addition functions exist for the controller:
+The following additional functions exist for the controller:
 * `getToken(user)` - generates a JSON web token for a user so they can communicate with API securely
 * `expiresIn(numDays)` - generates expiry date for the token
 
