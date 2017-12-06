@@ -40,6 +40,8 @@ Over the course of the entire project, 65 bugs were logged. Of those logged bugs
 
 ## QA History
 
+![QA Test Passing History](https://i.imgur.com/JnmmXkE.jpg)
+
 ![Bug History](https://i.imgur.com/OMiyS71.jpg)
 
 ## Client-side Tests [35 / 35 Tests Passing]
