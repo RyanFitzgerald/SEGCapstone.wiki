@@ -6,7 +6,9 @@ To trigger the test suites, simply run `npm test` from the server and the client
 
 ## Total Bug Count
 
-Over the course of the entire project, X bugs were logged. Of those logged bugs, X still remain.
+Over the course of the entire project, X bugs were logged. Of those logged bugs, X still remain. Namely:
+
+*
 
 ## Previous Results Summary
 
