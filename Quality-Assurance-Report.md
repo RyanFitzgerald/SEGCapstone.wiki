@@ -6,7 +6,7 @@ To trigger the test suites, simply run `npm test` from the server and the client
 
 ## Total Bug Count
 
-Over the course of the entire project, X bugs were logged. Of those logged bugs, X still remain. Namely:
+Over the course of the entire project, 65 bugs were logged. Of those logged bugs, 4 still remain. Namely:
 
 *
 
@@ -38,9 +38,9 @@ Over the course of the entire project, X bugs were logged. Of those logged bugs,
 
 *Total Tests Not Running: 0* 
 
-## QA Over Time
+## QA History
 
-[insert chart from presentation showing bugs over time]
+![Bug History](https://i.imgur.com/OMiyS71.jpg)
 
 ## Client-side Tests [22 / 24 Tests Passing]
 
