@@ -26,15 +26,15 @@ Over the course of the entire project, X bugs were logged. Of those logged bugs,
 
 ## Current Results
 
-*Test plan last executed: November 13, 2017*
+*Test plan last executed: December 6, 2017*
 
-*Total Tests Run: 71*
+*Total Tests Run: 84*
 
-*Total Tests Passed: 71*
+*Total Tests Passed: 84*
 
 *Total Tests Failed: 0*
 
-*Total Tests Not Running: 5* 
+*Total Tests Not Running: 0* 
 
 ## QA Over Time
 
