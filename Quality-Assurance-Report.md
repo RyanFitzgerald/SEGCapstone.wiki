@@ -42,7 +42,7 @@ Over the course of the entire project, 65 bugs were logged. Of those logged bugs
 
 ![Bug History](https://i.imgur.com/OMiyS71.jpg)
 
-## Client-side Tests [22 / 24 Tests Passing]
+## Client-side Tests [35 / 35 Tests Passing]
 
 Client-side tests ensure that all components are rendered correctly to the client and they are seeing what they should be seeing.
 
@@ -112,7 +112,7 @@ Client-side tests ensure that all components are rendered correctly to the clien
 ### components/clients/View.test.js [1/1 Passing]
 - should render correctly [passing]
 
-## Server-side Tests [49 / 52 Tests Passing]
+## Server-side Tests [49 / 49 Tests Passing]
 
 Server-side tests ensure that all routes, models, and controllers work as intended and that logic and data are handled correctly.
 
