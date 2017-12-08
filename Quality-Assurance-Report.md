@@ -8,7 +8,10 @@ To trigger the test suites, simply run `npm test` from the server and the client
 
 Over the course of the entire project, 65 bugs were logged. Of those logged bugs, 4 still remain. Namely:
 
-*
+* Reloading a page on the front-end should rebuild that route and not redirect to the home page (due to limitation with React Router and authentication)
+* If you delete your own account when you're logged in, it should immediately remove the session and log you out
+* You should be able to have pagination on notes, files, etc. added to projects and clients so they don't prolong the page too much if many are added
+* If cache or history is cleared on the browser, you should be logged out immediately on not on next reload when the server realizes your session no longer exists (i.e. utilize sockets)
 
 ## Previous Results Summary
 
@@ -114,7 +117,7 @@ Client-side tests ensure that all components are rendered correctly to the clien
 ### components/clients/View.test.js [1/1 Passing]
 - should render correctly [passing]
 
-## Server-side Tests [49 / 49 Tests Passing]
+## Server-side Tests [61 / 61 Tests Passing]
 
 Server-side tests ensure that all routes, models, and controllers work as intended and that logic and data are handled correctly.
 
