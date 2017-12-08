@@ -133,7 +133,7 @@ This page shows all the current possible project types on the system and allows 
 
 ### User Directory
 
-This is the first page you land on when clicking the Settings tab in the header. It's contains a full list of all Users in the system and allows you to filter them based on their name, email, or role. You can also sort the results.
+This is the first page you land on when clicking the Settings tab in the header. It contains a full list of all Users in the system and allows you to filter them based on their name, email, or role. You can also sort the results.
 
 ![User Directory](https://i.imgur.com/27rRMiC.jpg)
 
