@@ -33,9 +33,9 @@ Over the course of the entire project, 65 bugs were logged. Of those logged bugs
 
 *Test plan last executed: December 6, 2017*
 
-*Total Tests Run: 84*
+*Total Tests Run: 96*
 
-*Total Tests Passed: 84*
+*Total Tests Passed: 96*
 
 *Total Tests Failed: 0*
 
@@ -188,7 +188,16 @@ Server-side tests ensure that all routes, models, and controllers work as intend
 - it should UPDATE a user by the given id [passing]
 - it should DELETE a user by the given id [passing]
 
-### statsController.test.js [0/3 Passing]
-- it should GET all project stats [not running]
-- it should GET all client stats [not running]
-- it should GET all comparison stats [not running]
+### statsController.test.js [12/12 Passing]
+- it should GET all the total stats [passing]
+- it should NOT GET all the total stats with token missing [passing]
+- it should NOT GET all the total stats with invalid token [passing]
+- it should GET all the total stats by type [passing]
+- it should NOT GET all the total stats by type with token missing [passing]
+- it should NOT GET all the total stats by type with invalid token [passing]
+- it should GET all the total stats by salesmen [passing]
+- it should NOT GET all the total stats by salesmen with token missing [passing]
+- it should NOT GET all the total stats by salesmen with invalid token [passing]
+- it should GET all the total stats by referrals [passing]
+- it should NOT GET all the total stats by referrals with token missing [passing]
+- it should NOT GET all the total stats by referrals with invalid token [passing]
