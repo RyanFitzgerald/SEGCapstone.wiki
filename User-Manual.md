@@ -27,7 +27,7 @@ There are 4 client-related pages on the system: Client Directory, Add A Client, 
 
 ### Client Directory
 
-This is the first page you land on when clicking the Client tab in the header. It's contains a full list of all Clients in the system and allows you to filter them based on their name, street, postal code, city, or which salesman acquired them. You can also sort the results or export them to a CSV. Moreover, there is a map towards the bottom of the page that maps out all records in the current listing.
+This is the first page you land on when clicking the Client tab in the header. It contains a full list of all Clients in the system and allows you to filter them based on their name, street, postal code, city, or which salesman acquired them. You can also sort the results or export them to a CSV. Moreover, there is a map towards the bottom of the page that maps out all records in the current listing.
 
 ![Client Directory](https://i.imgur.com/Z2KLllA.jpg)
 
@@ -61,7 +61,7 @@ There are 4 project-related pages on the system: Project Directory, Add A Projec
 
 ### Project Directory
 
-This is the first page you land on when clicking the Project tab in the header. It's contains a full list of all Projects in the system and allows you to filter them based on their file number, street, city, postal code, status, and type. You can also sort the results or export them to a CSV. Moreover, there is a map towards the bottom of the page that maps out all records in the current listing.
+This is the first page you land on when clicking the Project tab in the header. It contains a full list of all Projects in the system and allows you to filter them based on their file number, street, city, postal code, status, and type. You can also sort the results or export them to a CSV. Moreover, there is a map towards the bottom of the page that maps out all records in the current listing.
 
 ![Project Directory](https://i.imgur.com/i2F1Lw2.jpg)
 
