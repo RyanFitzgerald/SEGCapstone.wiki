@@ -1,10 +1,10 @@
 ## Project Objectives
 
-This project was intended to help RenovAction, a full-service, Ottawa based renovation company, speed up their processes and reduce time spent on paperwork. In other words, RenovAction wanted a system that would allow them replace their paper records with digital. These paper records include their renovation projects, clients, and salesmen data. Moreover, RenovAction wanted to be able to use past projects to predict the trajectory of future projects. Finally, they also wanted any employee to be able to access the system from anywhere they had internet connection for various purposes, such as finding a project location, showing previous projects to potential new clients, and quickly looking up data on anything.
+This project was intended to help RenovAction, a full-service, Ottawa based renovation company, speed up their processes and reduce time spent on paperwork. In other words, RenovAction wanted a system that would allow them to replace their paper records with digital records. These paper records include their renovation projects, clients, and salesmen data. Moreover, RenovAction wanted to be able to use past projects to predict the trajectory of future projects. Finally, they also wanted any employee to be able to access the system from anywhere they had internet connection for various purposes, such as finding a project location, showing previous projects to potential new clients, and quickly looking up data on anything.
 
 ## Project Requirements
 
-The project had a number of requirements, however some of the most critical ones were:
+The project had a number of requirements, however, some of the most critical ones were:
 
 * The system must be secure since customer data will be stored in it
 * The system must be accessible online by anyone with credentials and an internet connection
@@ -18,7 +18,7 @@ The project was worked on for roughly 12 months. During this period the context 
 
 ### Trimester 1 (January - April 2017)
 
-This period focused primarily on gathering and validating requirements with the client. Moreover, our team focused on establishing the technologies that would be used to best meet the client's needs. This period was also responsible for the initial design of the model, view, and controller components of the system. By the end of the trimester, the system was able to add, edit, view, and delete projects / clients. Furthermore, the system was able to filter the list of projects and clients. The system by the end of the trimester was able to meet the most critical requirements for the client, which left him satisfied with the progress of the project.
+This period focused primarily on gathering and validating requirements with the client. Moreover, our team focused on establishing the technologies that would be used to best meet the client's needs. This period was also responsible for the initial design of the model, view, and controller components of the system. By the end of the trimester, the system was able to add, edit, view, and delete projects / clients. Furthermore, the system was able to filter the list of projects and clients. The system by the end of the trimester was able to meet the most critical requirements for the client, which left the client satisfied with the progress of the project.
 
 ### Trimester 2 (May - August 2017)
 
@@ -26,7 +26,7 @@ This period focused primarily on overhauling the user-interface, refactoring the
 
 ### Trimester 3 (September - December 2017)
 
-This period focused on implementing the final core features, applying rigorous quality assurance activities, and preparing for the hand-off of the project. User authentication was one of the final core features that was implemented during this trimester. This feature required the end-users of the system to have registered accounts in order to access the system. This is important because there sensitive data that the client must protect in order to address client confidentiality and competitor reconnaissance. Moreover, the client wanted certain users to have different access rights in the system. This led to the implementation of User Roles. There were 3 roles that were used in order to determine the user access rights: _Salesmen_, _Administration_, _Super Admin_. The last core feature was the statistics feature. This feature was designed to help the client see the current trends in projects (sales volume), which can enable the client to predict future trends and plan for them accordingly. The statistics feature can show the total sales volume based of projects, the total sales volume by project type, the total sales volume by each salesmen, and the total sales volume by referral method. 
+This period focused on implementing the final core features, applying rigorous quality assurance activities, and preparing for the hand-off of the project. User authentication was one of the final core features that was implemented during this trimester. This feature required the end-users of the system to have registered accounts in order to access the system. This is important because there sensitive data that the client must protect in order to address client confidentiality and competitor reconnaissance. Moreover, the client wanted certain users to have different access rights in the system. This led to the implementation of User Roles. There were 3 roles that were used in order to determine the user's access rights: _Salesmen_, _Administration_, _Super Admin_. The last core feature was the statistics feature. This feature was designed to help the client see the current trends in projects (sales volume), which can enable the client to predict future trends and plan for them accordingly. The statistics feature can show the total sales volume by projects, the total sales volume by project type, the total sales volume by each salesmen, and the total sales volume by referral method. 
 
 In terms of quality assurance, this trimester led to the implementation of automated tests. Since new features were being added during this trimester the automated tests helped stabilize the rate of bugs being detected. Additionally, this trimester focused primarily on the following activities in terms of quality assurance: browser compatibility, usability, security, and non-conformance issues. Finally, this trimester also focused on priming the production environment for the first official production release of the product. This was accompanied by technical documentation and a user manual that was intended to help the client transition for the hand-off.
 
@@ -41,7 +41,7 @@ Various technical challenges came up throughout the process of developing the sy
 * Creating effective automated tests to detect bugs earlier
   * Solution: use Chai/Mocha to test server-side functionality (i.e. models, controllers) and Jest/Enzyme to test client-side functionality (i.e. views - React components)
 * Applying the best standards to pass objects as properties in React
-  * Solution: see what the official documentation suggests as well as industry leaders use the technology (i.e. AirBnB)
+  * Solution: see what the official documentation suggests as well as how industry leaders use the technology (i.e. AirBnB)
 * Learning the different querying methods from MongoDB
   * Solution: read the official documentation and experiment locally
 * Learning how to relate MongoDB models
@@ -58,16 +58,16 @@ Various technical challenges came up throughout the process of developing the sy
 ### What worked?
 
 * Taking the time to properly learn and understand the technologies used in the project helped the team communicate better with one another, develop features faster, and optimize the system’s design
-* Communicating daily between team members (i.e. in-person or messaging) was very effective in advancing the project forward and for assessing the project status
-* Using documented coding standards and linters helped improve the readability/maintainability/homogeneity of the code
+* Communicating daily between team members (i.e. in-person or messaging) was very effective in advancing the project forward and for assessing the project's status
+* Applying coding standards and linters helped improve the readability/maintainability/homogeneity of the code
 * Creating high-level design documentation helped reaffirm our design decisions and conceptualize the system
 * Showing iterations to the client and working with them as much as possible helped avoid wasting time on rewrites and massive changes
 
 ### What didn’t work and what lessons were learned?
 
 * Should have better utilize our issue tracker (i.e. Trello) in order to better track the status of bugs (e.g. backlog, in-progress, complete)
-* Creating test plans/scenarios for the client could have provided quicker client feedback, instead of only letting the client test current builds during weekly meetings.
-* Should have had our staging environment operational before the development phase. This would have showed the client earlier incremental progress of the project, which would have enabled earlier client feedback.
+* Creating test plans/scenarios for the client could have provided quicker client feedback, instead of only letting the client test the current builds during weekly meetings.
+* Should have had our staging environment operational before the development phase. This would have showed the client earlier incremental progress of the project, which would have enabled earlier client feedback (e.g. could have potentially avoided massive UI overhaul).
 * Trying to formalize project management processes (e.g. configuration management, ticket assignments, team meetings, etc.), for our small team, led to more confusion and overhead
 
 ### What did we gain from this project?
@@ -83,8 +83,8 @@ Various technical challenges came up throughout the process of developing the sy
   * Jest
   * Enzyme
 * Ability to manage a project while managing other non-related important tasks/projects (e.g. other university courses, or a full-time job)
-* Experienced the interaction between real customers and the various risks that ensue when developing a product for a real customer (i.e. changing requirements)
-* Increased our knowledge of the entire development process (start to finish) from architecture design to coding to testing and even to deployment / devops.
+* Gained the experience of interacting with a real client and the various risks that ensue when developing a product for a real client (i.e. changing requirements)
+* Increased our knowledge of the entire development process (start to finish) from architecture/design to coding to testing and even to deployment / DevOps.
 
 ## Achievements and Successes
 
@@ -103,7 +103,7 @@ The achievements and successes we had relating to the customer and system users 
 
 * Delivered a product that satisfied the client's needs
 * Delivered a product that will drastically cut down on administrative tasks for the client
-* Delivered a product that is easy to use for the user's of the system after repeated iteration
+* Delivered a product that is easy to use for the users' of the system after repeated iteration
 
 ## System Architecture and Deployment
 
