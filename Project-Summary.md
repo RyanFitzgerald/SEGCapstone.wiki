@@ -65,7 +65,7 @@ Various technical challenges came up throughout the process of developing the sy
 
 ### What didn’t work and what lessons were learned?
 
-* Should have better utilize our issue tracker (i.e. Trello) in order to better track the status of bugs (e.g. backlog, in-progress, complete)
+* Should have better utilized our issue tracker (i.e. Trello) in order to better track the status of bugs (e.g. backlog, in-progress, complete), to be able to categorize them effectively, and to prioritize them in order to figure out where our effort should be placed first.
 * Creating test plans/scenarios for the client could have provided quicker client feedback, instead of only letting the client test the current builds during weekly meetings.
 * Should have had our staging environment operational before the development phase. This would have showed the client earlier incremental progress of the project, which would have enabled earlier client feedback (e.g. could have potentially avoided massive UI overhaul).
 * Trying to formalize project management processes (e.g. configuration management, ticket assignments, team meetings, etc.), for our small team, led to more confusion and overhead
