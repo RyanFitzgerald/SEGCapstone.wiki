@@ -29,7 +29,7 @@ Over the course of the entire project, 65 bugs were logged. Of those logged bugs
 
 **Server-side Tests [49 / 52 Tests Passing]**
 
-## Current Results
+## Current Results Summary
 
 *Test plan last executed: December 6, 2017*
 
