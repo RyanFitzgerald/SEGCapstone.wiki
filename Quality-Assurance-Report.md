@@ -11,7 +11,13 @@ Over the course of the entire project, 65 bugs were logged. Of those logged bugs
 * Reloading a page on the front-end should rebuild that route and not redirect to the home page (due to limitation with React Router and authentication)
 * If you delete your own account when you're logged in, it should immediately remove the session and log you out
 * You should be able to have pagination on notes, files, etc. added to projects and clients so they don't prolong the page too much if many are added
-* If cache or history is cleared on the browser, you should be logged out immediately on not on next reload when the server realizes your session no longer exists (i.e. utilize sockets)
+* If there are no clients / projects when a search is made, the loading wheel keeps spinning, but it should instead show "No results".
+
+## QA History
+
+![QA Test Passing History](https://i.imgur.com/JnmmXkE.jpg)
+
+![Bug History](https://i.imgur.com/OMiyS71.jpg)
 
 ## Previous Results Summary
 
@@ -40,12 +46,6 @@ Over the course of the entire project, 65 bugs were logged. Of those logged bugs
 *Total Tests Failed: 0*
 
 *Total Tests Not Running: 0* 
-
-## QA History
-
-![QA Test Passing History](https://i.imgur.com/JnmmXkE.jpg)
-
-![Bug History](https://i.imgur.com/OMiyS71.jpg)
 
 ## Client-side Tests [35 / 35 Tests Passing]
 
