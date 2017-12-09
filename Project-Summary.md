@@ -66,14 +66,14 @@ Various technical challenges came up throughout the process of developing the sy
 ### What didn’t work and what lessons were learned?
 
 * Should have better utilized our issue tracker (i.e. Trello) in order to better track the status of bugs (e.g. backlog, in-progress, complete), to be able to categorize them effectively, and to prioritize them in order to figure out where our effort should be placed first.
-* Creating test plans/scenarios for the client could have provided quicker client feedback, instead of only letting the client test the current builds during weekly meetings.
-* Should have had our staging environment operational before the development phase. This would have showed the client earlier incremental progress of the project, which would have enabled earlier client feedback (e.g. could have potentially avoided massive UI overhaul).
-* Trying to formalize project management processes (e.g. configuration management, ticket assignments, team meetings, etc.), for our small team, led to more confusion and overhead
+* Creating test plans / scenarios for the client could have provided quicker and more effective client feedback, instead of just sending them the link to the staging site or showing them the current status at weekly meetings.
+* Should have had our staging environment operational before the development phase. This would have showed the client earlier incremental progress of the project, which would have enabled earlier client feedback (e.g. could have potentially avoided massive UI overhaul if they had more experience working with the system).
+* Trying to formalize project management processes (e.g. configuration management, ticket assignments, team meetings, etc.), for our small team, led to more confusion and overhead. We should have sat down early on and decided on what processes would actually provide benefit and which would cause delays. We learned that not all processes are suited for small teams.
 
 ### What did we gain from this project?
 
 * Ability to coordinate and share tasks with team members with varying competencies
-* Learned how to use new technologies (note: “new” meaning that our team had no previous experience with the main technologies in question). The main technologies were:
+* Learned how to use new technologies that are popular in the tech market currently (note: “new” meaning that our team had no previous experience with the main technologies in question). The main technologies were:
   * Node.js
   * Express
   * React
@@ -84,7 +84,7 @@ Various technical challenges came up throughout the process of developing the sy
   * Enzyme
 * Ability to manage a project while managing other non-related important tasks/projects (e.g. other university courses, or a full-time job)
 * Gained the experience of interacting with a real client and the various risks that ensue when developing a product for a real client (i.e. changing requirements)
-* Increased our knowledge of the entire development process (start to finish) from architecture/design to coding to testing and even to deployment / DevOps.
+* Increased our knowledge of the entire development process (start to finish) from architecture / design to coding to testing and even to deployment / DevOps.
 
 ## Achievements and Successes
 
@@ -94,7 +94,8 @@ The technical achievements and successes we had were:
 
 * Built a full-scale system using new technologies in which we weren't well versed in at first
 * Developed architecture that is capable of scaling as the system grows
-* Implemented thorough test suites covering much of the client and server-side functionality
+* Implemented thorough test suites covering much of the client and server-side functionality to assure quality
+* Built the system to work with multiple third-party services to increase performance (i.e. Heroku for hosting, mLab for Database-as-a-service, etc.)
 * Successfully managed the project and all related technical challenges while managing other courses and full-time jobs
 
 ### Customer and Users
@@ -103,7 +104,8 @@ The achievements and successes we had relating to the customer and system users 
 
 * Delivered a product that satisfied the client's needs
 * Delivered a product that will drastically cut down on administrative tasks for the client
-* Delivered a product that is easy to use for the users' of the system after repeated iteration
+* Delivered a product that will allow client to shift from paper records to more valuable, data-centric digital records
+* Delivered a product that is easy to use for the users' of the system after repeated iteration and UI improvements
 
 ## System Architecture and Deployment
 
