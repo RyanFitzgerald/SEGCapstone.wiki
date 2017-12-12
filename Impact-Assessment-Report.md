@@ -10,15 +10,19 @@ PIPEDA is a Canadian government act that dictates how private sector companies m
 
 ## Standards
 
-In terms of standards, there was 1 primary standard of interest for our system:
+In terms of standards, there was 2 primary standards of interest for our system:
+
+### HTTPS / TLS 1.0
+
+Our system uses TLS 1.0, more commonly known as HTTPS in order to secure traffic and avoid packet sniffing from potential attackers. In today's online world, having your site run on HTTPS is the bare minimum needed for security. In fact, many modern browsers will alert to the user that the site is insecure if it is still running on HTTP and requires things like passwords.
 
 ### Web Content Accessibility Guidelines (WCAG)
 
-WCAG are a series of guidelines that dictate how a website should be created in order to be accessible to those with various disabilities. The relevant authority for this standard is the W3C or World Wide Web Consortium. In order to ensure conformance to these standards, we have followed principles outlines by them (i.e. ensuring all images have alt tags, pages can be navigated via tabs, etc.) and where possible, used tools to verify comformance (such as WebAIM for colour contrast checking).
+WCAG are a series of guidelines that dictate how a website should be created in order to be accessible to those with various disabilities. The relevant authority for this standard is the W3C or World Wide Web Consortium. Specifically, we were most concerned with the colour contrast portions of the standards in case any employees may have difficulties with vision.  In order to ensure conformance to these standards, we have followed principles outlines by them (i.e. ensuring all images have alt tags, pages can be navigated via tabs, etc.) and where possible, used tools to verify conformance. Specifically, we made use of [WebAIM](https://webaim.org/) and their colour contrast checker tool to ensure the relevant portions of our site met or exceeded colour contrast accessibility guidelines.
 
 ## Liability Issues
 
-Liability resulting from misuse or flaws in the system would primarily fall on the client. There are 2 potential sources of liability: integrity of data and confidentiality of data.
+As agreed upon with our client, we are handing over the system as is and all liability resulting from misuse or flaws in the system would fall on them. There are 2 potential sources of liability: integrity of data and confidentiality of data.
 
 Integrity of data represents the accuracy of information within the system. The system will be used to contact clients, find addresses for project sites or client homes, figure out statistics which will lead to future business decisions (such as choosing where to allocate advertising budgets), and more. In general, the client will begin to rely on the system and it's accuracy for dealing with their clients and making future business decisions, therefore we need to ensure the integrity of data is maintained at all times. In order to maintain data integrity, we have imposed access control mechanisms that control which user can see which data as well as which user can edit, delete, or add data. This limits data manipulation to just those trusted by the client. Moreover, we have implemented JSON Web Tokens and various other authentication mechanisms to stop outside attackers.
 
